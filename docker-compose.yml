@@ -1,0 +1,56 @@
+name: rikkei-ss17-bai04
+services:
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:7.17.0
+    container_name: rikkei-ss17-bai04-elasticsearch
+    mem_limit: 1400m
+    cpus: 1.0
+    pids_limit: 256
+    environment:
+      discovery.type: single-node
+      ES_JAVA_OPTS: "-Xms384m -Xmx384m -XX:ActiveProcessorCount=2 -XX:MaxDirectMemorySize=128m"
+      JDK_JAVA_OPTIONS: "-XX:-UseContainerSupport"
+      xpack.security.enabled: "false"
+      node.store.allow_mmap: "false"
+    ulimits:
+      nofile: {soft: 65536, hard: 65536}
+    ports: ["127.0.0.1:19204:9200"]
+    volumes: ["elasticsearch-data:/usr/share/elasticsearch/data"]
+    networks: [logging-network]
+    healthcheck:
+      test: [CMD-SHELL, "curl -fsS --max-time 3 http://localhost:9200/ >/dev/null"]
+      interval: 5s
+      timeout: 4s
+      retries: 30
+    logging:
+      options: {max-size: 5m, max-file: "2"}
+  logstash:
+    image: docker.elastic.co/logstash/logstash:7.17.0
+    container_name: rikkei-ss17-bai04-logstash
+    mem_limit: 1400m
+    cpus: 1.0
+    pids_limit: 256
+    environment:
+      LS_JAVA_OPTS: "-Xms384m -Xmx384m -XX:ActiveProcessorCount=2 -XX:MaxDirectMemorySize=128m"
+      XPACK_MONITORING_ENABLED: "false"
+      PIPELINE_WORKERS: "1"
+      PIPELINE_BATCH_SIZE: "20"
+      PIPELINE_ECS_COMPATIBILITY: disabled
+    ports: ["127.0.0.1:15004:5000", "127.0.0.1:19604:9600"]
+    volumes:
+      - ./logstash/pipeline:/usr/share/logstash/pipeline:ro
+      - logstash-data:/usr/share/logstash/data
+    depends_on:
+      elasticsearch: {condition: service_healthy}
+    networks: [logging-network]
+    stop_grace_period: 30s
+    logging:
+      options: {max-size: 5m, max-file: "2"}
+networks:
+  logging-network:
+    driver: bridge
+volumes:
+  elasticsearch-data:
+    name: rikkei-ss17-bai04-elasticsearch-data
+  logstash-data:
+    name: rikkei-ss17-bai04-logstash-data

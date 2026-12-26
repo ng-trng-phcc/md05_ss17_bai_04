@@ -1,0 +1,173 @@
+{
+  "bytes": 124526504,
+  "connections": 3,
+  "delay_ms": 50.0,
+  "invalid": 0,
+  "lines": 14448,
+  "mode": "normal",
+  "pause_until": 0,
+  "slow_until": 0,
+  "started_at": 1798321321.810863,
+  "transitions": [
+    {
+      "at": 1798321324.507966,
+      "mode": "paused",
+      "seconds": 1.0
+    },
+    {
+      "at": 1798321325.5081065,
+      "mode": "normal",
+      "seconds": 0.0
+    },
+    {
+      "at": 1798321325.9115305,
+      "mode": "paused",
+      "seconds": 1.0
+    },
+    {
+      "at": 1798321326.91163,
+      "mode": "normal",
+      "seconds": 0.0
+    },
+    {
+      "at": 1798321327.334075,
+      "mode": "paused",
+      "seconds": 1.0
+    },
+    {
+      "at": 1798321328.3342547,
+      "mode": "normal",
+      "seconds": 0.0
+    },
+    {
+      "at": 1798321328.7075481,
+      "mode": "paused",
+      "seconds": 1.0
+    },
+    {
+      "at": 1798321329.7078245,
+      "mode": "normal",
+      "seconds": 0.0
+    },
+    {
+      "at": 1798321330.0756269,
+      "mode": "paused",
+      "seconds": 1.0
+    },
+    {
+      "at": 1798321331.0758443,
+      "mode": "normal",
+      "seconds": 0.0
+    },
+    {
+      "at": 1798321331.4712818,
+      "mode": "paused",
+      "seconds": 1.0
+    },
+    {
+      "at": 1798321332.471029,
+      "mode": "normal",
+      "seconds": 0.0
+    },
+    {
+      "at": 1798321335.291566,
+      "mode": "paused",
+      "seconds": 1.0
+    },
+    {
+      "at": 1798321336.2912898,
+      "mode": "normal",
+      "seconds": 0.0
+    },
+    {
+      "at": 1798321336.7152364,
+      "mode": "paused",
+      "seconds": 1.0
+    },
+    {
+      "at": 1798321337.7153406,
+      "mode": "normal",
+      "seconds": 0.0
+    },
+    {
+      "at": 1798321338.08338,
+      "mode": "paused",
+      "seconds": 1.0
+    },
+    {
+      "at": 1798321339.0835965,
+      "mode": "normal",
+      "seconds": 0.0
+    },
+    {
+      "at": 1798321339.5306125,
+      "mode": "paused",
+      "seconds": 1.0
+    },
+    {
+      "at": 1798321340.530715,
+      "mode": "normal",
+      "seconds": 0.0
+    },
+    {
+      "at": 1798321340.9687343,
+      "mode": "paused",
+      "seconds": 1.0
+    },
+    {
+      "at": 1798321341.9690397,
+      "mode": "normal",
+      "seconds": 0.0
+    },
+    {
+      "at": 1798321342.386981,
+      "mode": "paused",
+      "seconds": 1.0
+    },
+    {
+      "at": 1798321343.3871977,
+      "mode": "normal",
+      "seconds": 0.0
+    },
+    {
+      "at": 1798321346.26963,
+      "mode": "paused",
+      "seconds": 1.0
+    },
+    {
+      "at": 1798321347.2697015,
+      "mode": "normal",
+      "seconds": 0.0
+    },
+    {
+      "at": 1798321347.639146,
+      "mode": "paused",
+      "seconds": 1.0
+    },
+    {
+      "at": 1798321348.6392732,
+      "mode": "normal",
+      "seconds": 0.0
+    },
+    {
+      "at": 1798321348.9742398,
+      "mode": "paused",
+      "seconds": 1.0
+    },
+    {
+      "at": 1798321349.974403,
+      "mode": "normal",
+      "seconds": 0.0
+    },
+    {
+      "at": 1798321350.4217675,
+      "mode": "paused",
+      "seconds": 1.0
+    },
+    {
+      "at": 1798321351.4220278,
+      "mode": "normal",
+      "seconds": 0.0
+    }
+  ]
+}

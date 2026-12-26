@@ -1,0 +1,108 @@
+{
+  "appender_diagnostics": [],
+  "appender_metrics": {
+    "attempted": 1600,
+    "inner_accepted": 1600,
+    "inner_append_failed": 0,
+    "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+    "outer_capacity": 0,
+    "tcp_event_sent_callbacks": 299,
+    "tcp_send_failure_callbacks": 0,
+    "timestamp": "2026-12-26T21:40:01.479970972Z"
+  },
+  "configuration": "docs/legacy/logback-baseline.xml",
+  "event_accounting": {
+    "attempted": 1600,
+    "confirmed_inner_append_rejections": 0,
+    "delivery_ratio": 1.0,
+    "drain_observation_deadline_seconds": 30,
+    "duplicates": 0,
+    "first_received_at": 1798321201.483391,
+    "inner_exact_pending": "not exposed by public encoder 8.1 API",
+    "last_received_at": 1798321201.6933258,
+    "missing": 0,
+    "missing_event_ids": [],
+    "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+    "missing_ratio": 0.0,
+    "note": "Unaccounted includes possible outer drops and unobservable in-flight/shutdown state; not a confirmed permanent-loss counter.",
+    "outer_drop_counter": "not exposed by stock Logback AsyncAppender; no fabricated counter",
+    "outer_queued_at_pre_shutdown_snapshot": null,
+    "received": 1600,
+    "received_bytes": 13826415,
+    "receiver_active_eps": 7621.417101064132,
+    "unaccounted_missing_beyond_confirmed_inner_rejections": 0,
+    "unexpected_ids": [],
+    "unique_received": 1600
+  },
+  "inner_ring_capacity": 8192,
+  "metrics_during_congestion": null,
+  "outer_capacity": 8192,
+  "receiver": {
+    "bytes": 13831553,
+    "connections": 1,
+    "delay_ms": 50.0,
+    "invalid": 0,
+    "lines": 1616,
+    "mode": "normal",
+    "pause_until": 0,
+    "slow_until": 0,
+    "started_at": 1798321194.5612833,
+    "transitions": [
+      {
+        "at": 1798321197.4757602,
+        "mode": "paused",
+        "seconds": 4.0
+      },
+      {
+        "at": 1798321201.4758983,
+        "mode": "normal",
+        "seconds": 0.0
+      }
+    ]
+  },
+  "request": {
+    "call": {
+      "count": 1600,
+      "payload": 8192,
+      "run_id": "baseline-tcp-9321c2d3"
+    },
+    "exit_code": 0,
+    "http_round_trip_ms": 142.2166210031719,
+    "response": {
+      "attempted": 1600,
+      "handler_ms": 32.45823,
+      "instance": "ss17-bai04-392170",
+      "logging_call_ms": 26.51265,
+      "payload_bytes": 8192,
+      "run_id": "baseline-tcp-9321c2d3",
+      "target_rate": 0,
+      "timestamp": "2026-12-26T21:39:57.611706415Z"
+    },
+    "stderr": "",
+    "stdout": "{\"instance\":\"ss17-bai04-392170\",\"timestamp\":\"2026-12-26T21:39:57.611706415Z\",\"logging_call_ms\":26.51265,\"payload_bytes\":8192,\"handler_ms\":32.45823,\"attempted\":1600,\"target_rate\":0,\"run_id\":\"baseline-tcp-9321c2d3\"}",
+    "timed_out": false
+  },
+  "shutdown": {
+    "bounded_wait_seconds": 18,
+    "final_listener_counters": {
+      "inner_accepted": 1600,
+      "inner_append_failed": 0,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "tcp_event_sent_callbacks": 1600,
+      "tcp_send_failure_callbacks": 0
+    },
+    "forced_kill": false,
+    "logger_context_shutdown": "Spring graceful shutdown hook requested with SIGTERM; inspect console diagnostics and receiver accounting",
+    "name": "baseline-tcp",
+    "process_returncode": 143,
+    "shutdown_ms": 264.50525499967625
+  },
+  "workload": {
+    "attempted": 1600,
+    "drain_deadline_seconds": 5.0,
+    "payload_bytes": 8192,
+    "producer_concurrency": 1,
+    "receiver_mode": "read paused for 4 seconds, then resumed",
+    "run_id": "baseline-tcp-9321c2d3"
+  }
+}

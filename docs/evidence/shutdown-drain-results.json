@@ -1,0 +1,107 @@
+[
+  {
+    "bounded_wait_seconds": 18,
+    "final_listener_counters": {
+      "inner_accepted": 1600,
+      "inner_append_failed": 0,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "tcp_event_sent_callbacks": 1600,
+      "tcp_send_failure_callbacks": 0
+    },
+    "forced_kill": false,
+    "logger_context_shutdown": "Spring graceful shutdown hook requested with SIGTERM; inspect console diagnostics and receiver accounting",
+    "name": "baseline-tcp",
+    "process_returncode": 143,
+    "shutdown_ms": 264.50525499967625
+  },
+  {
+    "bounded_wait_seconds": 18,
+    "final_listener_counters": {
+      "inner_accepted": 1599,
+      "inner_append_failed": 1,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "tcp_event_sent_callbacks": 1599,
+      "tcp_send_failure_callbacks": 0
+    },
+    "forced_kill": false,
+    "logger_context_shutdown": "Spring graceful shutdown hook requested with SIGTERM; inspect console diagnostics and receiver accounting",
+    "name": "controlled-blocking",
+    "process_returncode": 143,
+    "shutdown_ms": 63.72798400116153
+  },
+  {
+    "bounded_wait_seconds": 18,
+    "final_listener_counters": {
+      "inner_accepted": 1600,
+      "inner_append_failed": 0,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "tcp_event_sent_callbacks": 1600,
+      "tcp_send_failure_callbacks": 0
+    },
+    "forced_kill": false,
+    "logger_context_shutdown": "Spring graceful shutdown hook requested with SIGTERM; inspect console diagnostics and receiver accounting",
+    "name": "async-wrapper",
+    "process_returncode": 143,
+    "shutdown_ms": 164.29984800197417
+  },
+  {
+    "bounded_wait_seconds": 18,
+    "final_listener_counters": {
+      "inner_accepted": 112,
+      "inner_append_failed": 461,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "tcp_event_sent_callbacks": 112,
+      "tcp_send_failure_callbacks": 0
+    },
+    "forced_kill": false,
+    "logger_context_shutdown": "Spring graceful shutdown hook requested with SIGTERM; inspect console diagnostics and receiver accounting",
+    "name": "saturation-async",
+    "process_returncode": 143,
+    "shutdown_ms": 64.16160999651765
+  },
+  {
+    "bounded_wait_seconds": 18,
+    "final_listener_counters": {
+      "inner_accepted": 40,
+      "inner_append_failed": 0,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "tcp_event_sent_callbacks": 40,
+      "tcp_send_failure_callbacks": 0
+    },
+    "forced_kill": false,
+    "logger_context_shutdown": "Spring graceful shutdown hook requested with SIGTERM; inspect console diagnostics and receiver accounting",
+    "name": "within-capacity-async",
+    "process_returncode": 143,
+    "shutdown_ms": 64.03214800229762
+  },
+  {
+    "bounded_wait_seconds": 18,
+    "final_listener_counters": {
+      "inner_accepted": 1720,
+      "inner_append_failed": 0,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "tcp_event_sent_callbacks": 1720,
+      "tcp_send_failure_callbacks": 0
+    },
+    "forced_kill": false,
+    "logger_context_shutdown": "Spring graceful shutdown hook requested with SIGTERM; inspect console diagnostics and receiver accounting",
+    "name": "multi-request-final",
+    "process_returncode": 143,
+    "shutdown_ms": 214.2286430025706
+  },
+  {
+    "bounded_wait_seconds": 18,
+    "final_listener_counters": {
+      "inner_accepted": 40,
+      "inner_append_failed": 0,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "tcp_event_sent_callbacks": 40,
+      "tcp_send_failure_callbacks": 0
+    },
+    "forced_kill": false,
+    "logger_context_shutdown": "Spring graceful shutdown hook requested with SIGTERM; inspect console diagnostics and receiver accounting",
+    "name": "real-logstash",
+    "process_returncode": 143,
+    "shutdown_ms": 64.10003399651032
+  }
+]

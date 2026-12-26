@@ -1,0 +1,142 @@
+{
+  "appender_diagnostics": [],
+  "appender_metrics": {
+    "attempted": 40,
+    "inner_accepted": 40,
+    "inner_append_failed": 0,
+    "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+    "outer_capacity": 8192,
+    "outer_discarding_threshold": 0,
+    "outer_never_block": true,
+    "outer_queued": 0,
+    "outer_remaining": 8192,
+    "tcp_event_sent_callbacks": 40,
+    "tcp_send_failure_callbacks": 0,
+    "timestamp": "2026-12-26T21:41:45.073856216Z"
+  },
+  "configuration": "application/src/main/resources/logback-spring.xml",
+  "event_accounting": {
+    "attempted": 40,
+    "confirmed_inner_append_rejections": 0,
+    "delivery_ratio": 1.0,
+    "drain_observation_deadline_seconds": 30,
+    "duplicates": 0,
+    "first_received_at": 1798321305.0618804,
+    "inner_exact_pending": "not exposed by public encoder 8.1 API",
+    "last_received_at": 1798321305.103092,
+    "missing": 0,
+    "missing_event_ids": [],
+    "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+    "missing_ratio": 0.0,
+    "note": "Unaccounted includes possible outer drops and unobservable in-flight/shutdown state; not a confirmed permanent-loss counter.",
+    "outer_drop_counter": "not exposed by stock Logback AsyncAppender; no fabricated counter",
+    "outer_queued_at_pre_shutdown_snapshot": 0,
+    "received": 40,
+    "received_bytes": 29177,
+    "receiver_active_eps": 970.6003910814908,
+    "unaccounted_missing_beyond_confirmed_inner_rejections": 0,
+    "unexpected_ids": [],
+    "unique_received": 40
+  },
+  "inner_ring_capacity": 8192,
+  "metrics_during_congestion": null,
+  "outer_capacity": 8192,
+  "receiver": {
+    "bytes": 42532767,
+    "connections": 5,
+    "delay_ms": 50.0,
+    "invalid": 0,
+    "lines": 5031,
+    "mode": "normal",
+    "pause_until": 0,
+    "slow_until": 0,
+    "started_at": 1798321194.5612833,
+    "transitions": [
+      {
+        "at": 1798321197.4757602,
+        "mode": "paused",
+        "seconds": 4.0
+      },
+      {
+        "at": 1798321201.4758983,
+        "mode": "normal",
+        "seconds": 0.0
+      },
+      {
+        "at": 1798321209.569548,
+        "mode": "paused",
+        "seconds": 4.0
+      },
+      {
+        "at": 1798321213.5697367,
+        "mode": "normal",
+        "seconds": 0.0
+      },
+      {
+        "at": 1798321251.3446457,
+        "mode": "paused",
+        "seconds": 4.0
+      },
+      {
+        "at": 1798321255.3447516,
+        "mode": "normal",
+        "seconds": 0.0
+      },
+      {
+        "at": 1798321263.3056762,
+        "mode": "paused",
+        "seconds": 4.0
+      },
+      {
+        "at": 1798321267.3058338,
+        "mode": "normal",
+        "seconds": 0.0
+      }
+    ]
+  },
+  "request": {
+    "call": {
+      "count": 40,
+      "payload": 256,
+      "run_id": "within-capacity-async-76fe5d62"
+    },
+    "exit_code": 0,
+    "http_round_trip_ms": 90.95044300192967,
+    "response": {
+      "attempted": 40,
+      "handler_ms": 2.529803,
+      "instance": "ss17-bai04-396003",
+      "logging_call_ms": 1.953453,
+      "payload_bytes": 256,
+      "run_id": "within-capacity-async-76fe5d62",
+      "target_rate": 0,
+      "timestamp": "2026-12-26T21:41:45.061238931Z"
+    },
+    "stderr": "",
+    "stdout": "{\"instance\":\"ss17-bai04-396003\",\"run_id\":\"within-capacity-async-76fe5d62\",\"target_rate\":0,\"attempted\":40,\"handler_ms\":2.529803,\"payload_bytes\":256,\"logging_call_ms\":1.953453,\"timestamp\":\"2026-12-26T21:41:45.061238931Z\"}",
+    "timed_out": false
+  },
+  "shutdown": {
+    "bounded_wait_seconds": 18,
+    "final_listener_counters": {
+      "inner_accepted": 40,
+      "inner_append_failed": 0,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "tcp_event_sent_callbacks": 40,
+      "tcp_send_failure_callbacks": 0
+    },
+    "forced_kill": false,
+    "logger_context_shutdown": "Spring graceful shutdown hook requested with SIGTERM; inspect console diagnostics and receiver accounting",
+    "name": "within-capacity-async",
+    "process_returncode": 143,
+    "shutdown_ms": 64.03214800229762
+  },
+  "workload": {
+    "attempted": 40,
+    "drain_deadline_seconds": 5.0,
+    "payload_bytes": 256,
+    "producer_concurrency": 1,
+    "receiver_mode": "normal reader",
+    "run_id": "within-capacity-async-76fe5d62"
+  }
+}

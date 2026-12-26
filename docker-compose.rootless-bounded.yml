@@ -1,0 +1,12 @@
+# Explicitly selected only when rootless cgroup cpu/memory delegation is absent.
+# Compose !reset removes ONLY unsupported kernel memory/CPU quotas. The base
+# pids_limit stays configured/enforced and is verified by verify-container-pids.py.
+# JVM caps plus the fail-closed ResourceGuard provide additional (non-kernel)
+# bounds; see docs/research-notes.md. Do not use this overlay silently elsewhere.
+services:
+  elasticsearch:
+    mem_limit: !reset null
+    cpus: !reset null
+  logstash:
+    mem_limit: !reset null
+    cpus: !reset null

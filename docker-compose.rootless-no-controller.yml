@@ -1,0 +1,11 @@
+# Last-resort overlay for rootless managers that delegate neither memory/CPU nor
+# pids. Userspace watchdog and JVM caps remain, but no kernel quota is claimed.
+services:
+  elasticsearch:
+    mem_limit: !reset null
+    cpus: !reset null
+    pids_limit: !reset null
+  logstash:
+    mem_limit: !reset null
+    cpus: !reset null
+    pids_limit: !reset null

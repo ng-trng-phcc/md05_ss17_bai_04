@@ -1,0 +1,98 @@
+{
+  "async-wrapper": {
+    "attempted": 1600,
+    "delivered": 1600,
+    "logging_call_ms": 20.547575,
+    "request_ms": 25.119747
+  },
+  "baseline-tcp": {
+    "attempted": 1600,
+    "delivered": 1600,
+    "logging_call_ms": 26.51265,
+    "request_ms": 32.45823
+  },
+  "default-final-http-round-trips": {
+    "count": 6,
+    "max_ms": 78.26433900481788,
+    "min_ms": 65.59960600134218,
+    "p50_ms": 69.4792350041098,
+    "p95_ms": 78.26433900481788
+  },
+  "metadata": {
+    "event_count": 1600,
+    "external_observation": "one process and identical TCP receiver, sequential configuration trials; startup/network/cache state can differ",
+    "payload_bytes": 8192,
+    "receiver_pause_seconds": 4
+  },
+  "six-requests-per-policy": {
+    "A-native": {
+      "handler_distribution": {
+        "count": 6,
+        "max_ms": 20.55188,
+        "min_ms": 6.733975,
+        "p50_ms": 13.750739,
+        "p95_ms": 20.55188
+      },
+      "http_round_trip_distribution": {
+        "count": 6,
+        "max_ms": 114.92014399846084,
+        "min_ms": 78.10435099963797,
+        "p50_ms": 85.5885130004026,
+        "p95_ms": 114.92014399846084
+      },
+      "logging_call_distribution": {
+        "count": 6,
+        "max_ms": 18.359152,
+        "min_ms": 5.394926,
+        "p50_ms": 12.914893,
+        "p95_ms": 18.359152
+      }
+    },
+    "B-blocking": {
+      "handler_distribution": {
+        "count": 6,
+        "max_ms": 1046.646976,
+        "min_ms": 972.557061,
+        "p50_ms": 1036.106779,
+        "p95_ms": 1046.646976
+      },
+      "http_round_trip_distribution": {
+        "count": 6,
+        "max_ms": 1119.1861299957964,
+        "min_ms": 1041.816329001449,
+        "p50_ms": 1111.8020140056615,
+        "p95_ms": 1119.1861299957964
+      },
+      "logging_call_distribution": {
+        "count": 6,
+        "max_ms": 1044.64197,
+        "min_ms": 970.592445,
+        "p50_ms": 1034.807435,
+        "p95_ms": 1044.64197
+      }
+    },
+    "C-wrapper": {
+      "handler_distribution": {
+        "count": 6,
+        "max_ms": 20.7715,
+        "min_ms": 7.452233,
+        "p50_ms": 14.889788,
+        "p95_ms": 20.7715
+      },
+      "http_round_trip_distribution": {
+        "count": 6,
+        "max_ms": 99.96904900617665,
+        "min_ms": 78.26593900244916,
+        "p50_ms": 83.80727800249588,
+        "p95_ms": 99.96904900617665
+      },
+      "logging_call_distribution": {
+        "count": 6,
+        "max_ms": 17.894768,
+        "min_ms": 6.494682,
+        "p50_ms": 12.391462,
+        "p95_ms": 17.894768
+      }
+    }
+  }
+}

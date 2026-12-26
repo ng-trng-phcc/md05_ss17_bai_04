@@ -1,0 +1,326 @@
+{
+  "elasticsearch_query_transport": "docker exec to assignment-local Elasticsearch loopback:9200; avoids host rootless port forward",
+  "elasticsearch_version": "7.17.0",
+  "event_accounting": {
+    "attempted": 40,
+    "duplicates": 0,
+    "missing_event_ids": [],
+    "received": 40,
+    "unique_received": 40
+  },
+  "expected_events": 40,
+  "found": 40,
+  "index_pattern": "order-service-*",
+  "indices": [
+    "order-service-2026.12.26"
+  ],
+  "logstash_monitoring_api": {
+    "available": true,
+    "stats": {
+      "ephemeral_id": "9e416f98-f215-45e8-aafc-86e8305f3de5",
+      "events": {
+        "duration_in_millis": 428,
+        "filtered": 56,
+        "in": 56,
+        "out": 56,
+        "queue_push_duration_in_millis": 48
+      },
+      "host": "ba78842d97e6",
+      "http_address": "0.0.0.0:9600",
+      "id": "b8ce4ffe-45e9-4e89-a675-c81af382bae2",
+      "jvm": {
+        "gc": {
+          "collectors": {
+            "old": {
+              "collection_count": 4,
+              "collection_time_in_millis": 809
+            },
+            "young": {
+              "collection_count": 23,
+              "collection_time_in_millis": 563
+            }
+          }
+        },
+        "mem": {
+          "heap_committed_in_bytes": 389283840,
+          "heap_max_in_bytes": 389283840,
+          "heap_used_in_bytes": 171094752,
+          "heap_used_percent": 43,
+          "non_heap_committed_in_bytes": 184807424,
+          "non_heap_used_in_bytes": 159551904,
+          "pools": {
+            "old": {
+              "committed_in_bytes": 268435456,
+              "max_in_bytes": 268435456,
+              "peak_max_in_bytes": 268435456,
+              "peak_used_in_bytes": 135472456,
+              "used_in_bytes": 135472456
+            },
+            "survivor": {
+              "committed_in_bytes": 13369344,
+              "max_in_bytes": 13369344,
+              "peak_max_in_bytes": 13369344,
+              "peak_used_in_bytes": 13369344,
+              "used_in_bytes": 12574640
+            },
+            "young": {
+              "committed_in_bytes": 107479040,
+              "max_in_bytes": 107479040,
+              "peak_max_in_bytes": 107479040,
+              "peak_used_in_bytes": 107479040,
+              "used_in_bytes": 23047656
+            }
+          }
+        },
+        "threads": {
+          "count": 24,
+          "peak_count": 25
+        },
+        "uptime_in_millis": 143850
+      },
+      "name": "ba78842d97e6",
+      "os": {},
+      "pipeline": {
+        "batch_delay": 50,
+        "batch_size": 20,
+        "workers": 1
+      },
+      "pipelines": {
+        "main": {
+          "ephemeral_id": "2c94c88b-ba6a-4619-bd35-dfc90b0592b3",
+          "events": {
+            "duration_in_millis": 428,
+            "filtered": 56,
+            "in": 56,
+            "out": 56,
+            "queue_push_duration_in_millis": 48
+          },
+          "hash": "27b8292ae4fac56c9f995b697749d40e81c9fd30339a282b917e8b7805e8dd04",
+          "plugins": {
+            "codecs": [
+              {
+                "decode": {
+                  "duration_in_millis": 173,
+                  "out": 56,
+                  "writes_in": 16
+                },
+                "encode": {
+                  "duration_in_millis": 0,
+                  "writes_in": 0
+                },
+                "id": "json_lines_e2a2a2af-292a-462f-8ce1-c39c1071e5a8",
+                "name": "json_lines"
+              },
+              {
+                "decode": {
+                  "duration_in_millis": 0,
+                  "out": 0,
+                  "writes_in": 0
+                },
+                "encode": {
+                  "duration_in_millis": 0,
+                  "writes_in": 0
+                },
+                "id": "plain_8e7a7849-173b-4b96-ba00-998fa24c8d69",
+                "name": "plain"
+              }
+            ],
+            "filters": [],
+            "inputs": [
+              {
+                "events": {
+                  "out": 56,
+                  "queue_push_duration_in_millis": 48
+                },
+                "id": "9c6a6b5ccf913fc0067b3ef3c41e27e9ac21378704840caf7e51b9a4f51ff0b7",
+                "name": "tcp"
+              }
+            ],
+            "outputs": [
+              {
+                "bulk_requests": {
+                  "responses": {
+                    "200": 6
+                  },
+                  "successes": 6
+                },
+                "documents": {
+                  "successes": 56
+                },
+                "events": {
+                  "duration_in_millis": 436,
+                  "in": 56,
+                  "out": 56
+                },
+                "id": "e1c991dc072b6bb171a49aabdaef1a6522658214c30d9dff388c374accc05687",
+                "name": "elasticsearch"
+              }
+            ]
+          },
+          "queue": {
+            "events_count": 0,
+            "max_queue_size_in_bytes": 0,
+            "queue_size_in_bytes": 0,
+            "type": "memory"
+          },
+          "reloads": {
+            "failures": 0,
+            "last_error": null,
+            "last_failure_timestamp": null,
+            "last_success_timestamp": null,
+            "successes": 0
+          }
+        }
+      },
+      "process": {
+        "cpu": {
+          "load_average": {
+            "15m": 2.18,
+            "1m": 2.59,
+            "5m": 2.29
+          },
+          "percent": 2,
+          "total_in_millis": 45830
+        },
+        "max_file_descriptors": 524288,
+        "mem": {
+          "total_virtual_in_bytes": 4415332352
+        },
+        "open_file_descriptors": 112,
+        "peak_open_file_descriptors": 112
+      },
+      "queue": {
+        "events_count": 0
+      },
+      "reloads": {
+        "failures": 0,
+        "successes": 0
+      },
+      "snapshot": false,
+      "status": "green",
+      "version": "7.17.0"
+    }
+  },
+  "logstash_pipeline_readiness": {
+    "container": "rikkei-ss17-bai04-logstash",
+    "fresh_start_logs_only": true,
+    "last_log_lines": [
+      "[2026-12-26T21:39:51,231][INFO ][org.reflections.Reflections] Reflections took 68 ms to scan 1 urls, producing 119 keys and 417 values ",
+      "[2026-12-26T21:39:52,032][INFO ][logstash.outputs.elasticsearch][main] New Elasticsearch output {:class=>\"LogStash::Outputs::ElasticSearch\", :hosts=>[\"http://elasticsearch:9200\"]}",
+      "[2026-12-26T21:39:52,280][INFO ][logstash.outputs.elasticsearch][main] Elasticsearch pool URLs updated {:changes=>{:removed=>[], :added=>[http://elasticsearch:9200/]}}",
+      "[2026-12-26T21:39:52,448][WARN ][logstash.outputs.elasticsearch][main] Restored connection to ES instance {:url=>\"http://elasticsearch:9200/\"}",
+      "[2026-12-26T21:39:52,460][INFO ][logstash.outputs.elasticsearch][main] Elasticsearch version determined (7.17.0) {:es_version=>7}",
+      "[2026-12-26T21:39:52,461][WARN ][logstash.outputs.elasticsearch][main] Detected a 6.x and above cluster: the `type` event field won't be used to determine the document _type {:es_version=>7}",
+      "[2026-12-26T21:39:52,565][INFO ][logstash.outputs.elasticsearch][main] Config is not compliant with data streams. `data_stream => auto` resolved to `false`",
+      "[2026-12-26T21:39:52,565][INFO ][logstash.outputs.elasticsearch][main] Config is not compliant with data streams. `data_stream => auto` resolved to `false`",
+      "[2026-12-26T21:39:52,577][WARN ][logstash.javapipeline    ][main] 'pipeline.ordered' is enabled and is likely less efficient, consider disabling if preserving event order is not necessary",
+      "[2026-12-26T21:39:52,646][INFO ][logstash.javapipeline    ][main] Starting pipeline {:pipeline_id=>\"main\", \"pipeline.workers\"=>1, \"pipeline.batch.size\"=>20, \"pipeline.batch.delay\"=>50, \"pipeline.max_inflight\"=>20, \"pipeline.sources\"=>[\"/usr/share/logstash/pipeline/logstash.conf\"], :thread=>\"#<Thread:0x4771ef4c run>\"}",
+      "[2026-12-26T21:39:53,216][INFO ][logstash.javapipeline    ][main] Pipeline Java execution initialization time {\"seconds\"=>0.57}",
+      "[2026-12-26T21:39:53,310][INFO ][logstash.javapipeline    ][main] Pipeline started {\"pipeline.id\"=>\"main\"}",
+      "[2026-12-26T21:39:53,316][INFO ][logstash.inputs.tcp      ][main][9c6a6b5ccf913fc0067b3ef3c41e27e9ac21378704840caf7e51b9a4f51ff0b7] Starting tcp input listener {:address=>\"0.0.0.0:5000\", :ssl_enable=>false}",
+      "[2026-12-26T21:39:53,377][INFO ][logstash.agent           ] Pipelines running {:count=>1, :running_pipelines=>[:main], :non_running_pipelines=>[]}"
+    ],
+    "pipeline_ready": true,
+    "pipelines_running": true,
+    "started_at": "2026-12-26T21:39:35.801288172Z",
+    "tcp_input_listener": true
+  },
+  "metadata_valid": true,
+  "query_took_ms": 936,
+  "request": {
+    "call": {
+      "count": 40,
+      "payload": 256,
+      "run_id": "logstash-integration-f0979721"
+    },
+    "exit_code": 0,
+    "http_round_trip_ms": 106.45876699709333,
+    "response": {
+      "attempted": 40,
+      "handler_ms": 3.100838,
+      "instance": "ss17-bai04-396483",
+      "logging_call_ms": 2.402826,
+      "payload_bytes": 256,
+      "run_id": "logstash-integration-f0979721",
+      "target_rate": 0,
+      "timestamp": "2026-12-26T21:41:59.659721518Z"
+    },
+    "stderr": "",
+    "stdout": "{\"instance\":\"ss17-bai04-396483\",\"timestamp\":\"2026-12-26T21:41:59.659721518Z\",\"logging_call_ms\":2.402826,\"payload_bytes\":256,\"handler_ms\":3.100838,\"attempted\":40,\"target_rate\":0,\"run_id\":\"logstash-integration-f0979721\"}",
+    "timed_out": false
+  },
+  "run_id": "logstash-integration-f0979721",
+  "sample_events": [
+    {
+      "@timestamp": "2026-12-26T21:41:59.656Z",
+      "@version": "1",
+      "app_name": "order-service",
+      "env": "production",
+      "event_id": "logstash-integration-f0979721-0",
+      "host": "172.27.0.1",
+      "instance_id": "ss17-bai04-396483",
+      "level": "INFO",
+      "level_value": 20000,
+      "logger_name": "com.example.loggingdemo.BurstController",
+      "message": "BACKPRESSURE_PROBE sequence=0 payload=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "port": 49694,
+      "request_id": "logstash-integration-f0979721",
+      "run_id": "logstash-integration-f0979721",
+      "thread_name": "http-nio-127.0.0.1-18004-exec-2"
+    },
+    {
+      "@timestamp": "2026-12-26T21:41:59.658Z",
+      "@version": "1",
+      "app_name": "order-service",
+      "env": "production",
+      "event_id": "logstash-integration-f0979721-1",
+      "host": "172.27.0.1",
+      "instance_id": "ss17-bai04-396483",
+      "level": "INFO",
+      "level_value": 20000,
+      "logger_name": "com.example.loggingdemo.BurstController",
+      "message": "BACKPRESSURE_PROBE sequence=1 payload=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "port": 49694,
+      "request_id": "logstash-integration-f0979721",
+      "run_id": "logstash-integration-f0979721",
+      "thread_name": "http-nio-127.0.0.1-18004-exec-2"
+    },
+    {
+      "@timestamp": "2026-12-26T21:41:59.658Z",
+      "@version": "1",
+      "app_name": "order-service",
+      "env": "production",
+      "event_id": "logstash-integration-f0979721-10",
+      "host": "172.27.0.1",
+      "instance_id": "ss17-bai04-396483",
+      "level": "INFO",
+      "level_value": 20000,
+      "logger_name": "com.example.loggingdemo.BurstController",
+      "message": "BACKPRESSURE_PROBE sequence=10 payload=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "port": 49694,
+      "request_id": "logstash-integration-f0979721",
+      "run_id": "logstash-integration-f0979721",
+      "thread_name": "http-nio-127.0.0.1-18004-exec-2"
+    }
+  ],
+  "shutdown": {
+    "bounded_wait_seconds": 18,
+    "final_listener_counters": {
+      "inner_accepted": 40,
+      "inner_append_failed": 0,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "tcp_event_sent_callbacks": 40,
+      "tcp_send_failure_callbacks": 0
+    },
+    "forced_kill": false,
+    "logger_context_shutdown": "Spring graceful shutdown hook requested with SIGTERM; inspect console diagnostics and receiver accounting",
+    "name": "real-logstash",
+    "process_returncode": 143,
+    "shutdown_ms": 64.10003399651032
+  },
+  "success": true,
+  "total": {
+    "relation": "eq",
+    "value": 40
+  }
+}

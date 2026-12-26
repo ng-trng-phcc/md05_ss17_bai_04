@@ -1,0 +1,18 @@
+{
+  "kernel_pids_limit_enforced": true,
+  "containers": [
+    {
+      "name": "rikkei-ss17-bai04-elasticsearch",
+      "hostconfig_pids_limit": 256,
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/docker-13b2ed31aac0dc21484dab43efc92e99b77808c679d0a7b93eb3afb4aa4abc10.scope/pids.max",
+      "actual_pids_max": "256"
+    },
+    {
+      "name": "rikkei-ss17-bai04-logstash",
+      "hostconfig_pids_limit": 256,
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/user.slice/docker-ba78842d97e6e78242896bd1b5ceff8081206c7efbafc3ed78db019a08e3eaaf.scope/pids.max",
+      "actual_pids_max": "256"
+    }
+  ],
+  "note": "pids controller only; CPU/memory cgroup limits absent and not claimed"
+}

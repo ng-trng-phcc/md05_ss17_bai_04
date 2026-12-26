@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: order-service
+  main:
+    banner-mode: "off"
+server:
+  address: 127.0.0.1
+  port: 18004
+  shutdown: graceful
+  tomcat:
+    threads:
+      max: 12
+      min-spare: 2
+spring.lifecycle.timeout-per-shutdown-phase: 5s
+app:
+  logging:
+    app-name: order-service
+    logstash:
+      destination: 127.0.0.1:15004

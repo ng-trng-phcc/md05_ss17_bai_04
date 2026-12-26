@@ -1,0 +1,244 @@
+{
+  "controlled-blocking": {
+    "failed": 0,
+    "max_ms": 4.305574999307282,
+    "p50_ms": 2.658714998688083,
+    "p95_ms": 4.305574999307282,
+    "samples": [
+      {
+        "instance": "ss17-bai04-392572",
+        "latency_ms": 2.517150998755824,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-392572",
+        "latency_ms": 2.2545600004377775,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-392572",
+        "latency_ms": 2.4783000044408254,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-392572",
+        "latency_ms": 2.7775969938375056,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-392572",
+        "latency_ms": 2.445313999487553,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-392572",
+        "latency_ms": 3.254795999964699,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-392572",
+        "latency_ms": 4.305574999307282,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-392572",
+        "latency_ms": 2.0710390017484315,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-392572",
+        "latency_ms": 2.4373630003537983,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-392572",
+        "latency_ms": 2.271630000905134,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-392572",
+        "latency_ms": 2.658714998688083,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-392572",
+        "latency_ms": 4.143705002206843,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-392572",
+        "latency_ms": 3.0578350051655434,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-392572",
+        "latency_ms": 2.7576109932851978,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-392572",
+        "latency_ms": 2.339568003662862,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-392572",
+        "latency_ms": 2.8512589997262694,
+        "ok": true
+      }
+    ],
+    "successful": 16
+  },
+  "default-final-multiple-requests": {
+    "failed": 0,
+    "max_ms": 3.806116001214832,
+    "p50_ms": 2.217444001871627,
+    "p95_ms": 3.806116001214832,
+    "samples": [
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 1.9800680020125583,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 1.940160000231117,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 1.8325599958188832,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 3.806116001214832,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 1.865423000708688,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 2.316129997780081,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 1.9550619981600903,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 2.9128059977665544,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 2.2942279974813573,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 2.8385940022417344,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 2.217444001871627,
+        "ok": true
+      }
+    ],
+    "successful": 11
+  },
+  "saturation-async": {
+    "failed": 0,
+    "max_ms": 4.552161997708026,
+    "p50_ms": 3.415357001358643,
+    "p95_ms": 4.552161997708026,
+    "samples": [
+      {
+        "instance": "ss17-bai04-394406",
+        "latency_ms": 4.552161997708026,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-394406",
+        "latency_ms": 3.1761659993208013,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-394406",
+        "latency_ms": 3.7497589946724474,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-394406",
+        "latency_ms": 3.110714998911135,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-394406",
+        "latency_ms": 2.4109469959512353,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-394406",
+        "latency_ms": 3.7958249959046952,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-394406",
+        "latency_ms": 2.343660999031272,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-394406",
+        "latency_ms": 2.9990979965077713,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-394406",
+        "latency_ms": 3.614945999288466,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-394406",
+        "latency_ms": 3.4408540013828315,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-394406",
+        "latency_ms": 3.020478005055338,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-394406",
+        "latency_ms": 4.129537002881989,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-394406",
+        "latency_ms": 3.415357001358643,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-394406",
+        "latency_ms": 3.003605997946579,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-394406",
+        "latency_ms": 3.4863039982155897,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-394406",
+        "latency_ms": 2.487746998667717,
+        "ok": true
+      }
+    ],
+    "successful": 16
+  }
+}

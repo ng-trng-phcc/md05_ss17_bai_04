@@ -1,0 +1,21 @@
+{
+  "md05_ss17_bai_03": {
+    "commit": "4b38bbac087825d53f0d4c19bbfd64f1b4ad997f",
+    "status": "clean"
+  },
+  "md05_ss17_bai_02": {
+    "commit": "25548cc1601b5170f9825aa6da6fd373c735acd5",
+    "status": "clean"
+  },
+  "md05_ss16_bai_04": {
+    "commit": "8965eac7a1a24d9898faba2ab1519a9771fc8e35",
+    "status": "clean"
+  },
+  "md05_ss18_bai_02": {
+    "commit": "d94712297cffb3a08cb63447510378340a1f553f",
+    "status": "clean"
+  },
+  "selected": "md05_ss17_bai_03",
+  "copy_method": "git show pinned commit; no working-tree copies",
+  "utc": "2026-12-26T20:04:20.655824+00:00"
+}

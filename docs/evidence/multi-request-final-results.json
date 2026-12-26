@@ -1,0 +1,379 @@
+{
+  "default_inner_capacity": 8192,
+  "default_outer_capacity": 8192,
+  "event_accounting": {
+    "attempted": 1720,
+    "confirmed_inner_append_rejections": 0,
+    "delivery_ratio": 1.0,
+    "drain_observation_deadline_seconds": 30,
+    "duplicates": 0,
+    "first_received_at": 1798321316.5365963,
+    "inner_exact_pending": "not exposed by public encoder 8.1 API",
+    "last_received_at": 1798321316.7546058,
+    "missing": 0,
+    "missing_event_ids": [],
+    "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+    "missing_ratio": 0.0,
+    "note": "Unaccounted includes possible outer drops and unobservable in-flight/shutdown state; not a confirmed permanent-loss counter.",
+    "outer_drop_counter": "not exposed by stock Logback AsyncAppender; no fabricated counter",
+    "outer_queued_at_pre_shutdown_snapshot": 0,
+    "received": 1720,
+    "received_bytes": 13908007,
+    "receiver_active_eps": 7889.565462741607,
+    "unaccounted_missing_beyond_confirmed_inner_rejections": 0,
+    "unexpected_ids": [],
+    "unique_received": 1720
+  },
+  "final_metrics": {
+    "attempted": 1720,
+    "inner_accepted": 1720,
+    "inner_append_failed": 0,
+    "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+    "outer_capacity": 8192,
+    "outer_discarding_threshold": 0,
+    "outer_never_block": true,
+    "outer_queued": 0,
+    "outer_remaining": 8192,
+    "tcp_event_sent_callbacks": 307,
+    "tcp_send_failure_callbacks": 0,
+    "timestamp": "2026-12-26T21:41:56.583769725Z"
+  },
+  "health": {
+    "failed": 0,
+    "max_ms": 3.806116001214832,
+    "p50_ms": 2.217444001871627,
+    "p95_ms": 3.806116001214832,
+    "samples": [
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 1.9800680020125583,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 1.940160000231117,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 1.8325599958188832,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 3.806116001214832,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 1.865423000708688,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 2.316129997780081,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 1.9550619981600903,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 2.9128059977665544,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 2.2942279974813573,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 2.8385940022417344,
+        "ok": true
+      },
+      {
+        "instance": "ss17-bai04-396260",
+        "latency_ms": 2.217444001871627,
+        "ok": true
+      }
+    ],
+    "successful": 11
+  },
+  "http_round_trip_distribution": {
+    "count": 6,
+    "max_ms": 78.26433900481788,
+    "min_ms": 65.59960600134218,
+    "p50_ms": 69.4792350041098,
+    "p95_ms": 78.26433900481788
+  },
+  "pause_seconds": 4,
+  "preload": {
+    "call": {
+      "count": 1600,
+      "payload": 8192,
+      "run_id": "multi-final-2105edb6"
+    },
+    "exit_code": 0,
+    "http_round_trip_ms": 140.4580550006358,
+    "response": {
+      "attempted": 1600,
+      "handler_ms": 46.273811,
+      "instance": "ss17-bai04-396260",
+      "logging_call_ms": 40.654268,
+      "payload_bytes": 8192,
+      "run_id": "multi-final-2105edb6",
+      "target_rate": 0,
+      "timestamp": "2026-12-26T21:41:52.669455314Z"
+    },
+    "stderr": "",
+    "stdout": "{\"logging_call_ms\":40.654268,\"payload_bytes\":8192,\"handler_ms\":46.273811,\"attempted\":1600,\"target_rate\":0,\"run_id\":\"multi-final-2105edb6\",\"instance\":\"ss17-bai04-396260\",\"timestamp\":\"2026-12-26T21:41:52.669455314Z\"}",
+    "timed_out": false
+  },
+  "queue_samples": [
+    {
+      "attempted": 1620,
+      "inner_accepted": 1620,
+      "inner_append_failed": 0,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "outer_capacity": 8192,
+      "outer_discarding_threshold": 0,
+      "outer_never_block": true,
+      "outer_queued": 0,
+      "outer_remaining": 8192,
+      "tcp_event_sent_callbacks": 295,
+      "tcp_send_failure_callbacks": 0,
+      "timestamp": "2026-12-26T21:41:52.753836348Z"
+    },
+    {
+      "attempted": 1640,
+      "inner_accepted": 1640,
+      "inner_append_failed": 0,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "outer_capacity": 8192,
+      "outer_discarding_threshold": 0,
+      "outer_never_block": true,
+      "outer_queued": 0,
+      "outer_remaining": 8192,
+      "tcp_event_sent_callbacks": 295,
+      "tcp_send_failure_callbacks": 0,
+      "timestamp": "2026-12-26T21:41:52.956281442Z"
+    },
+    {
+      "attempted": 1660,
+      "inner_accepted": 1660,
+      "inner_append_failed": 0,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "outer_capacity": 8192,
+      "outer_discarding_threshold": 0,
+      "outer_never_block": true,
+      "outer_queued": 0,
+      "outer_remaining": 8192,
+      "tcp_event_sent_callbacks": 295,
+      "tcp_send_failure_callbacks": 0,
+      "timestamp": "2026-12-26T21:41:53.158323296Z"
+    },
+    {
+      "attempted": 1680,
+      "inner_accepted": 1680,
+      "inner_append_failed": 0,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "outer_capacity": 8192,
+      "outer_discarding_threshold": 0,
+      "outer_never_block": true,
+      "outer_queued": 0,
+      "outer_remaining": 8192,
+      "tcp_event_sent_callbacks": 295,
+      "tcp_send_failure_callbacks": 0,
+      "timestamp": "2026-12-26T21:41:53.358495758Z"
+    },
+    {
+      "attempted": 1700,
+      "inner_accepted": 1700,
+      "inner_append_failed": 0,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "outer_capacity": 8192,
+      "outer_discarding_threshold": 0,
+      "outer_never_block": true,
+      "outer_queued": 0,
+      "outer_remaining": 8192,
+      "tcp_event_sent_callbacks": 295,
+      "tcp_send_failure_callbacks": 0,
+      "timestamp": "2026-12-26T21:41:53.555976575Z"
+    },
+    {
+      "attempted": 1720,
+      "inner_accepted": 1720,
+      "inner_append_failed": 0,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "outer_capacity": 8192,
+      "outer_discarding_threshold": 0,
+      "outer_never_block": true,
+      "outer_queued": 0,
+      "outer_remaining": 8192,
+      "tcp_event_sent_callbacks": 295,
+      "tcp_send_failure_callbacks": 0,
+      "timestamp": "2026-12-26T21:41:53.753830728Z"
+    }
+  ],
+  "request_samples": [
+    {
+      "call": {
+        "count": 20,
+        "payload": 256,
+        "run_id": "multi-final-2105edb6-probe0"
+      },
+      "exit_code": 0,
+      "http_round_trip_ms": 78.26433900481788,
+      "response": {
+        "attempted": 20,
+        "handler_ms": 0.461346,
+        "instance": "ss17-bai04-396260",
+        "logging_call_ms": 0.211389,
+        "payload_bytes": 256,
+        "run_id": "multi-final-2105edb6-probe0",
+        "target_rate": 0,
+        "timestamp": "2026-12-26T21:41:52.750671686Z"
+      },
+      "stderr": "",
+      "stdout": "{\"logging_call_ms\":0.211389,\"payload_bytes\":256,\"handler_ms\":0.461346,\"attempted\":20,\"target_rate\":0,\"run_id\":\"multi-final-2105edb6-probe0\",\"instance\":\"ss17-bai04-396260\",\"timestamp\":\"2026-12-26T21:41:52.750671686Z\"}",
+      "timed_out": false
+    },
+    {
+      "call": {
+        "count": 20,
+        "payload": 256,
+        "run_id": "multi-final-2105edb6-probe1"
+      },
+      "exit_code": 0,
+      "http_round_trip_ms": 69.4792350041098,
+      "response": {
+        "attempted": 20,
+        "handler_ms": 0.331966,
+        "instance": "ss17-bai04-396260",
+        "logging_call_ms": 0.152162,
+        "payload_bytes": 256,
+        "run_id": "multi-final-2105edb6-probe1",
+        "target_rate": 0,
+        "timestamp": "2026-12-26T21:41:52.953684452Z"
+      },
+      "stderr": "",
+      "stdout": "{\"logging_call_ms\":0.152162,\"payload_bytes\":256,\"handler_ms\":0.331966,\"attempted\":20,\"target_rate\":0,\"run_id\":\"multi-final-2105edb6-probe1\",\"instance\":\"ss17-bai04-396260\",\"timestamp\":\"2026-12-26T21:41:52.953684452Z\"}",
+      "timed_out": false
+    },
+    {
+      "call": {
+        "count": 20,
+        "payload": 256,
+        "run_id": "multi-final-2105edb6-probe2"
+      },
+      "exit_code": 0,
+      "http_round_trip_ms": 70.10133500443771,
+      "response": {
+        "attempted": 20,
+        "handler_ms": 0.303031,
+        "instance": "ss17-bai04-396260",
+        "logging_call_ms": 0.146261,
+        "payload_bytes": 256,
+        "run_id": "multi-final-2105edb6-probe2",
+        "target_rate": 0,
+        "timestamp": "2026-12-26T21:41:53.155739955Z"
+      },
+      "stderr": "",
+      "stdout": "{\"logging_call_ms\":0.146261,\"payload_bytes\":256,\"handler_ms\":0.303031,\"attempted\":20,\"target_rate\":0,\"run_id\":\"multi-final-2105edb6-probe2\",\"instance\":\"ss17-bai04-396260\",\"timestamp\":\"2026-12-26T21:41:53.155739955Z\"}",
+      "timed_out": false
+    },
+    {
+      "call": {
+        "count": 20,
+        "payload": 256,
+        "run_id": "multi-final-2105edb6-probe3"
+      },
+      "exit_code": 0,
+      "http_round_trip_ms": 68.17314599902602,
+      "response": {
+        "attempted": 20,
+        "handler_ms": 0.322428,
+        "instance": "ss17-bai04-396260",
+        "logging_call_ms": 0.187275,
+        "payload_bytes": 256,
+        "run_id": "multi-final-2105edb6-probe3",
+        "target_rate": 0,
+        "timestamp": "2026-12-26T21:41:53.355546073Z"
+      },
+      "stderr": "",
+      "stdout": "{\"logging_call_ms\":0.187275,\"payload_bytes\":256,\"handler_ms\":0.322428,\"attempted\":20,\"target_rate\":0,\"run_id\":\"multi-final-2105edb6-probe3\",\"instance\":\"ss17-bai04-396260\",\"timestamp\":\"2026-12-26T21:41:53.355546073Z\"}",
+      "timed_out": false
+    },
+    {
+      "call": {
+        "count": 20,
+        "payload": 256,
+        "run_id": "multi-final-2105edb6-probe4"
+      },
+      "exit_code": 0,
+      "http_round_trip_ms": 65.59960600134218,
+      "response": {
+        "attempted": 20,
+        "handler_ms": 0.207721,
+        "instance": "ss17-bai04-396260",
+        "logging_call_ms": 0.074694,
+        "payload_bytes": 256,
+        "run_id": "multi-final-2105edb6-probe4",
+        "target_rate": 0,
+        "timestamp": "2026-12-26T21:41:53.553601270Z"
+      },
+      "stderr": "",
+      "stdout": "{\"logging_call_ms\":0.074694,\"payload_bytes\":256,\"handler_ms\":0.207721,\"attempted\":20,\"target_rate\":0,\"run_id\":\"multi-final-2105edb6-probe4\",\"instance\":\"ss17-bai04-396260\",\"timestamp\":\"2026-12-26T21:41:53.553601270Z\"}",
+      "timed_out": false
+    },
+    {
+      "call": {
+        "count": 20,
+        "payload": 256,
+        "run_id": "multi-final-2105edb6-probe5"
+      },
+      "exit_code": 0,
+      "http_round_trip_ms": 66.21422599710058,
+      "response": {
+        "attempted": 20,
+        "handler_ms": 0.168455,
+        "instance": "ss17-bai04-396260",
+        "logging_call_ms": 0.08087,
+        "payload_bytes": 256,
+        "run_id": "multi-final-2105edb6-probe5",
+        "target_rate": 0,
+        "timestamp": "2026-12-26T21:41:53.751352076Z"
+      },
+      "stderr": "",
+      "stdout": "{\"logging_call_ms\":0.08087,\"payload_bytes\":256,\"handler_ms\":0.168455,\"attempted\":20,\"target_rate\":0,\"run_id\":\"multi-final-2105edb6-probe5\",\"instance\":\"ss17-bai04-396260\",\"timestamp\":\"2026-12-26T21:41:53.751352076Z\"}",
+      "timed_out": false
+    }
+  ],
+  "runs": {
+    "multi-final-2105edb6": 1600,
+    "multi-final-2105edb6-probe0": 20,
+    "multi-final-2105edb6-probe1": 20,
+    "multi-final-2105edb6-probe2": 20,
+    "multi-final-2105edb6-probe3": 20,
+    "multi-final-2105edb6-probe4": 20,
+    "multi-final-2105edb6-probe5": 20
+  },
+  "shutdown": {
+    "bounded_wait_seconds": 18,
+    "final_listener_counters": {
+      "inner_accepted": 1720,
+      "inner_append_failed": 0,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "tcp_event_sent_callbacks": 1720,
+      "tcp_send_failure_callbacks": 0
+    },
+    "forced_kill": false,
+    "logger_context_shutdown": "Spring graceful shutdown hook requested with SIGTERM; inspect console diagnostics and receiver accounting",
+    "name": "multi-request-final",
+    "process_returncode": 143,
+    "shutdown_ms": 214.2286430025706
+  }
+}

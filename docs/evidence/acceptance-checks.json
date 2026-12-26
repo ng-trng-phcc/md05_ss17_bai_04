@@ -1,0 +1,303 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "Final XML uses stock AsyncAppender",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Exactly one wrapped TCP path",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Explicit nonblocking outer policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Finite outer shutdown timeout",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Preserved legacy literal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A original native TCP genuine producer completed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A original native TCP event ID accounting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A original native TCP recorded logging and request duration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "B controlled blocking genuine producer completed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "B controlled blocking event ID accounting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "B controlled blocking recorded logging and request duration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C final wrapper genuine producer completed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C final wrapper event ID accounting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C final wrapper recorded logging and request duration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "S saturation genuine producer completed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "S saturation event ID accounting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "S saturation recorded logging and request duration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "W within capacity genuine producer completed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "W within capacity event ID accounting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "W within capacity recorded logging and request duration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A native appender no outer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A/C equivalent workload and ring",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "B outer queue actually full",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "B producer delay observed under selected policy",
+      "passed": true,
+      "detail": "measured 4069.169 ms; not attributed to original default"
+    },
+    {
+      "check": "C default policy delivered all within-capacity backlog",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "W all expected receiver IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "S positive inner queue rejection evidence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "S loss permitted and honestly accounted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Multiple final producer requests during paused receiver",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Multiple final health checks under congestion",
+      "passed": true,
+      "detail": "controlled-blocking: 16 ok, 0 failed; default-final-multiple-requests: 11 ok, 0 failed; saturation-async: 16 ok, 0 failed"
+    },
+    {
+      "check": "Multiple request run receiver IDs accounted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All tracked JVMs bounded graceful SIGTERM exits",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Real Logstash Elasticsearch ID and metadata query",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Actual Logstash 7.17 TCP listener and pipeline started",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Optional Logstash monitoring API result honestly recorded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Measured Logstash document count agrees with prior JSON evidence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Resolved dependency evidence exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Active bounded-workload watchdog stayed within thresholds",
+      "passed": true,
+      "detail": "Userspace monitor, not kernel enforcement"
+    },
+    {
+      "check": "No false container quota claim",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Delegated pids cap verified in actual cgroups",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Container CPU/memory remain explicitly unbounded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Supplemental latency run had active watchdog",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Six comparable requests per policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Fourteen authentic screenshot files",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Screenshot checksum 01_original_tcp_appender_configuration.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Screenshot checksum 02_tcp_appender_internal_async_architecture.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Screenshot checksum 03_controlled_slow_receiver_running.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Screenshot checksum 04_baseline_logging_performance.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Screenshot checksum 05_blocking_queue_backpressure_reproduced.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Screenshot checksum 06_async_appender_configuration.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Screenshot checksum 07_queue_and_discard_policy_configuration.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Screenshot checksum 08_application_responsive_under_congestion.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Screenshot checksum 09_actual_latency_comparison.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Screenshot checksum 10_queue_saturation_event_accounting.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Screenshot checksum 11_within_capacity_log_delivery_verified.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Screenshot checksum 12_logstash_elasticsearch_ingestion_verified.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Screenshot checksum 13_graceful_queue_shutdown_verified.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Screenshot checksum 14_async_logging_verification_passed.png",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "limitations": [
+    "Controlled loopback synthetic bursts only; not production 10000 EPS benchmark.",
+    "No real Logstash congestion pause experiment claimed; separate controlled receiver reproduces backpressure.",
+    "Public encoder 8.1 API does not expose exact inner ring occupancy.",
+    "Stock AsyncAppender exposes no direct outer-drop counter. Unaccounted missing IDs are not called confirmed permanent loss.",
+    "Rootless Docker cgroup delegation unavailable: JVM heaps/direct memory/processor-count bounded, no container hard memory/CPU quota claimed.",
+    "Screenshot/public release checks are separately verified before final publication."
+  ]
+}

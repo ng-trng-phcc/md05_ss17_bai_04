@@ -1,0 +1,1694 @@
+{
+  "A-native": {
+    "configuration": "docs/legacy/logback-baseline.xml",
+    "event_accounting": {
+      "attempted": 4800,
+      "confirmed_inner_append_rejections": 0,
+      "delivery_ratio": 1.0,
+      "drain_observation_deadline_seconds": 30,
+      "duplicates": 0,
+      "first_received_at": 1798321324.6044202,
+      "inner_exact_pending": "not exposed by public encoder 8.1 API",
+      "last_received_at": 1798321332.628608,
+      "missing": 0,
+      "missing_event_ids": [],
+      "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+      "missing_ratio": 0.0,
+      "note": "Unaccounted includes possible outer drops and unobservable in-flight/shutdown state; not a confirmed permanent-loss counter.",
+      "outer_drop_counter": "not exposed by stock Logback AsyncAppender; no fabricated counter",
+      "outer_queued_at_pre_shutdown_snapshot": null,
+      "received": 4800,
+      "received_bytes": 41489294,
+      "receiver_active_eps": 598.1913830636979,
+      "unaccounted_missing_beyond_confirmed_inner_rejections": 0,
+      "unexpected_ids": [],
+      "unique_received": 4800
+    },
+    "handler_distribution": {
+      "count": 6,
+      "max_ms": 20.55188,
+      "min_ms": 6.733975,
+      "p50_ms": 13.750739,
+      "p95_ms": 20.55188
+    },
+    "health_samples": [
+      {
+        "failed": 0,
+        "max_ms": 4.416998999658972,
+        "p50_ms": 4.106385997147299,
+        "p95_ms": 4.416998999658972,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 3.809031994023826,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 4.416998999658972,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 2.2582659948966466,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 4.106385997147299,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      },
+      {
+        "failed": 0,
+        "max_ms": 3.8758790033170953,
+        "p50_ms": 3.2137230009539053,
+        "p95_ms": 3.8758790033170953,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 3.8758790033170953,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 3.169919000356458,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 2.3615180034539662,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 3.2137230009539053,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      },
+      {
+        "failed": 0,
+        "max_ms": 2.2937190005904995,
+        "p50_ms": 2.2782149972044863,
+        "p95_ms": 2.2937190005904995,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 2.2937190005904995,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 2.1859249973203987,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 1.789396999811288,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 2.2782149972044863,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      },
+      {
+        "failed": 0,
+        "max_ms": 2.8656600043177605,
+        "p50_ms": 2.3776559974066913,
+        "p95_ms": 2.8656600043177605,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 2.8656600043177605,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 2.2787439957028255,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 2.0523170023807324,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 2.3776559974066913,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      },
+      {
+        "failed": 0,
+        "max_ms": 4.284694994566962,
+        "p50_ms": 3.7545489976764657,
+        "p95_ms": 4.284694994566962,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 3.7545489976764657,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 4.284694994566962,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 2.4958860012702644,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 3.3292239968432114,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      },
+      {
+        "failed": 0,
+        "max_ms": 2.1878349944017828,
+        "p50_ms": 2.101828999002464,
+        "p95_ms": 2.1878349944017828,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 2.1878349944017828,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 1.9779280046350323,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 2.101828999002464,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397078",
+            "latency_ms": 1.8157309968955815,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      }
+    ],
+    "http_round_trip_distribution": {
+      "count": 6,
+      "max_ms": 114.92014399846084,
+      "min_ms": 78.10435099963797,
+      "p50_ms": 85.5885130004026,
+      "p95_ms": 114.92014399846084
+    },
+    "logging_call_distribution": {
+      "count": 6,
+      "max_ms": 18.359152,
+      "min_ms": 5.394926,
+      "p50_ms": 12.914893,
+      "p95_ms": 18.359152
+    },
+    "per_request_accounting": [
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321324.6044202,
+        "last_received_at": 1798321325.6629865,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6914884,
+        "receiver_active_eps": 755.7391312377687,
+        "unexpected_ids": [],
+        "unique_received": 800
+      },
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321326.9148815,
+        "last_received_at": 1798321327.0560026,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6914883,
+        "receiver_active_eps": 5668.8880817023,
+        "unexpected_ids": [],
+        "unique_received": 800
+      },
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321327.4058583,
+        "last_received_at": 1798321328.4870756,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6914879,
+        "receiver_active_eps": 739.9067774447105,
+        "unexpected_ids": [],
+        "unique_received": 800
+      },
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321329.7134392,
+        "last_received_at": 1798321329.8187997,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6914892,
+        "receiver_active_eps": 7592.977819213693,
+        "unexpected_ids": [],
+        "unique_received": 800
+      },
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321331.0797422,
+        "last_received_at": 1798321331.2101266,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6914885,
+        "receiver_active_eps": 6135.701224418145,
+        "unexpected_ids": [],
+        "unique_received": 800
+      },
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321331.5405312,
+        "last_received_at": 1798321332.628608,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6914871,
+        "receiver_active_eps": 735.2421979851985,
+        "unexpected_ids": [],
+        "unique_received": 800
+      }
+    ],
+    "queue_samples": [
+      {
+        "attempted": 800,
+        "inner_accepted": 800,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 0,
+        "tcp_event_sent_callbacks": 295,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:04.997125435Z"
+      },
+      {
+        "attempted": 1600,
+        "inner_accepted": 1600,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 0,
+        "tcp_event_sent_callbacks": 1092,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:06.396698352Z"
+      },
+      {
+        "attempted": 2400,
+        "inner_accepted": 2400,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 0,
+        "tcp_event_sent_callbacks": 1894,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:07.815455214Z"
+      },
+      {
+        "attempted": 3200,
+        "inner_accepted": 3200,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 0,
+        "tcp_event_sent_callbacks": 2695,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:09.189466723Z"
+      },
+      {
+        "attempted": 4000,
+        "inner_accepted": 4000,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 0,
+        "tcp_event_sent_callbacks": 3497,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:10.562691038Z"
+      },
+      {
+        "attempted": 4800,
+        "inner_accepted": 4800,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 0,
+        "tcp_event_sent_callbacks": 4295,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:11.951888880Z"
+      }
+    ],
+    "request_samples": [
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-A-native-8da78c53"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 114.92014399846084,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 16.651194,
+          "instance": "ss17-bai04-397078",
+          "logging_call_ms": 13.873096,
+          "payload_bytes": 8192,
+          "run_id": "dist-A-native-8da78c53",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:04.619104864Z"
+        },
+        "stderr": "",
+        "stdout": "{\"instance\":\"ss17-bai04-397078\",\"timestamp\":\"2026-12-26T21:42:04.619104864Z\",\"logging_call_ms\":13.873096,\"payload_bytes\":8192,\"handler_ms\":16.651194,\"attempted\":800,\"target_rate\":0,\"run_id\":\"dist-A-native-8da78c53\"}",
+        "timed_out": false
+      },
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-A-native-da395241"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 91.54506599588785,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 20.55188,
+          "instance": "ss17-bai04-397078",
+          "logging_call_ms": 18.359152,
+          "payload_bytes": 8192,
+          "run_id": "dist-A-native-da395241",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:06.001312591Z"
+        },
+        "stderr": "",
+        "stdout": "{\"instance\":\"ss17-bai04-397078\",\"timestamp\":\"2026-12-26T21:42:06.001312591Z\",\"logging_call_ms\":18.359152,\"payload_bytes\":8192,\"handler_ms\":20.55188,\"attempted\":800,\"target_rate\":0,\"run_id\":\"dist-A-native-da395241\"}",
+        "timed_out": false
+      },
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-A-native-8f0febc4"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 81.66294500551885,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 6.733975,
+          "instance": "ss17-bai04-397078",
+          "logging_call_ms": 5.394926,
+          "payload_bytes": 8192,
+          "run_id": "dist-A-native-8f0febc4",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:07.411916249Z"
+        },
+        "stderr": "",
+        "stdout": "{\"instance\":\"ss17-bai04-397078\",\"timestamp\":\"2026-12-26T21:42:07.411916249Z\",\"logging_call_ms\":5.394926,\"payload_bytes\":8192,\"handler_ms\":6.733975,\"attempted\":800,\"target_rate\":0,\"run_id\":\"dist-A-native-8f0febc4\"}",
+        "timed_out": false
+      },
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-A-native-ab8e7652"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 85.5885130004026,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 13.750739,
+          "instance": "ss17-bai04-397078",
+          "logging_call_ms": 12.914893,
+          "payload_bytes": 8192,
+          "run_id": "dist-A-native-ab8e7652",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:08.791608532Z"
+        },
+        "stderr": "",
+        "stdout": "{\"instance\":\"ss17-bai04-397078\",\"timestamp\":\"2026-12-26T21:42:08.791608532Z\",\"logging_call_ms\":12.914893,\"payload_bytes\":8192,\"handler_ms\":13.750739,\"attempted\":800,\"target_rate\":0,\"run_id\":\"dist-A-native-ab8e7652\"}",
+        "timed_out": false
+      },
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-A-native-705df12b"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 78.10435099963797,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 9.188562,
+          "instance": "ss17-bai04-397078",
+          "logging_call_ms": 8.071517,
+          "payload_bytes": 8192,
+          "run_id": "dist-A-native-705df12b",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:10.152072205Z"
+        },
+        "stderr": "",
+        "stdout": "{\"instance\":\"ss17-bai04-397078\",\"timestamp\":\"2026-12-26T21:42:10.152072205Z\",\"logging_call_ms\":8.071517,\"payload_bytes\":8192,\"handler_ms\":9.188562,\"attempted\":800,\"target_rate\":0,\"run_id\":\"dist-A-native-705df12b\"}",
+        "timed_out": false
+      },
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-A-native-f0dcdcf9"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 80.78938300604932,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 10.574433,
+          "instance": "ss17-bai04-397078",
+          "logging_call_ms": 9.71159,
+          "payload_bytes": 8192,
+          "run_id": "dist-A-native-f0dcdcf9",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:11.550582674Z"
+        },
+        "stderr": "",
+        "stdout": "{\"instance\":\"ss17-bai04-397078\",\"timestamp\":\"2026-12-26T21:42:11.550582674Z\",\"logging_call_ms\":9.71159,\"payload_bytes\":8192,\"handler_ms\":10.574433,\"attempted\":800,\"target_rate\":0,\"run_id\":\"dist-A-native-f0dcdcf9\"}",
+        "timed_out": false
+      }
+    ],
+    "shutdown": {
+      "bounded_wait_seconds": 18,
+      "final_listener_counters": {
+        "inner_accepted": 4800,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "tcp_event_sent_callbacks": 4800,
+        "tcp_send_failure_callbacks": 0
+      },
+      "forced_kill": false,
+      "logger_context_shutdown": "Spring graceful shutdown hook requested with SIGTERM; inspect console diagnostics and receiver accounting",
+      "name": "distribution-A-native",
+      "process_returncode": 143,
+      "shutdown_ms": 65.94469900301192
+    },
+    "workload": {
+      "drain_observation_deadline_seconds": 30,
+      "events_per_request": 800,
+      "payload_bytes": 8192,
+      "producer_concurrency": 1,
+      "receiver_pause_seconds": 1,
+      "request_count": 6
+    }
+  },
+  "B-blocking": {
+    "configuration": "docs/experiments/logback-blocking.xml",
+    "event_accounting": {
+      "attempted": 4800,
+      "confirmed_inner_append_rejections": 0,
+      "delivery_ratio": 1.0,
+      "drain_observation_deadline_seconds": 30,
+      "duplicates": 0,
+      "first_received_at": 1798321336.2939982,
+      "inner_exact_pending": "not exposed by public encoder 8.1 API",
+      "last_received_at": 1798321343.536716,
+      "missing": 0,
+      "missing_event_ids": [],
+      "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+      "missing_ratio": 0.0,
+      "note": "Unaccounted includes possible outer drops and unobservable in-flight/shutdown state; not a confirmed permanent-loss counter.",
+      "outer_drop_counter": "not exposed by stock Logback AsyncAppender; no fabricated counter",
+      "outer_queued_at_pre_shutdown_snapshot": 0,
+      "received": 4800,
+      "received_bytes": 41518109,
+      "receiver_active_eps": 662.7346488398244,
+      "unaccounted_missing_beyond_confirmed_inner_rejections": 0,
+      "unexpected_ids": [],
+      "unique_received": 4800
+    },
+    "handler_distribution": {
+      "count": 6,
+      "max_ms": 1046.646976,
+      "min_ms": 972.557061,
+      "p50_ms": 1036.106779,
+      "p95_ms": 1046.646976
+    },
+    "health_samples": [
+      {
+        "failed": 0,
+        "max_ms": 3.814460003923159,
+        "p50_ms": 2.6456160048837774,
+        "p95_ms": 3.814460003923159,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 3.814460003923159,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 2.4206269954447635,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 2.6456160048837774,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 2.0476639983826317,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      },
+      {
+        "failed": 0,
+        "max_ms": 3.6127459970884956,
+        "p50_ms": 2.5764570018509403,
+        "p95_ms": 3.6127459970884956,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 2.5764570018509403,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 1.9982810044893995,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 3.6127459970884956,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 2.3052760006976314,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      },
+      {
+        "failed": 0,
+        "max_ms": 2.218971996626351,
+        "p50_ms": 2.069724003376905,
+        "p95_ms": 2.218971996626351,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 2.0252920003258623,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 2.069724003376905,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 2.218971996626351,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 2.0261590034351684,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      },
+      {
+        "failed": 0,
+        "max_ms": 3.2251140000880696,
+        "p50_ms": 3.030330000910908,
+        "p95_ms": 3.2251140000880696,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 2.1002020002924837,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 2.4110620070132427,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 3.030330000910908,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 3.2251140000880696,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      },
+      {
+        "failed": 0,
+        "max_ms": 2.2985510004218668,
+        "p50_ms": 1.9325800021761097,
+        "p95_ms": 2.2985510004218668,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 1.7191360020660795,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 1.8324380071135238,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 1.9325800021761097,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 2.2985510004218668,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      },
+      {
+        "failed": 0,
+        "max_ms": 2.3719169985270128,
+        "p50_ms": 2.1049240021966398,
+        "p95_ms": 2.3719169985270128,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 2.1049240021966398,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 2.0274729977245443,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 2.3719169985270128,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397545",
+            "latency_ms": 2.033534001384396,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      }
+    ],
+    "http_round_trip_distribution": {
+      "count": 6,
+      "max_ms": 1119.1861299957964,
+      "min_ms": 1041.816329001449,
+      "p50_ms": 1111.8020140056615,
+      "p95_ms": 1119.1861299957964
+    },
+    "logging_call_distribution": {
+      "count": 6,
+      "max_ms": 1044.64197,
+      "min_ms": 970.592445,
+      "p50_ms": 1034.807435,
+      "p95_ms": 1044.64197
+    },
+    "per_request_accounting": [
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321336.2939982,
+        "last_received_at": 1798321336.4405987,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6919679,
+        "receiver_active_eps": 5457.0078729912975,
+        "unexpected_ids": [],
+        "unique_received": 800
+      },
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321337.7185044,
+        "last_received_at": 1798321337.8007927,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6919678,
+        "receiver_active_eps": 9721.920832584849,
+        "unexpected_ids": [],
+        "unique_received": 800
+      },
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321338.152924,
+        "last_received_at": 1798321339.2392852,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6919702,
+        "receiver_active_eps": 736.4033456168062,
+        "unexpected_ids": [],
+        "unique_received": 800
+      },
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321340.5328958,
+        "last_received_at": 1798321340.6726625,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6919683,
+        "receiver_active_eps": 5723.824340183957,
+        "unexpected_ids": [],
+        "unique_received": 800
+      },
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321341.0360062,
+        "last_received_at": 1798321342.12989,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6919671,
+        "receiver_active_eps": 731.339137212268,
+        "unexpected_ids": [],
+        "unique_received": 800
+      },
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321342.4541135,
+        "last_received_at": 1798321343.536716,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6919696,
+        "receiver_active_eps": 738.9600516565054,
+        "unexpected_ids": [],
+        "unique_received": 800
+      }
+    ],
+    "queue_samples": [
+      {
+        "attempted": 448,
+        "inner_accepted": 362,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 64,
+        "outer_discarding_threshold": 0,
+        "outer_never_block": false,
+        "outer_policy": "blocking when full; controlled comparison only",
+        "outer_queued": 64,
+        "outer_remaining": 0,
+        "tcp_event_sent_callbacks": 298,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:15.774770791Z"
+      },
+      {
+        "attempted": 1286,
+        "inner_accepted": 1159,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 64,
+        "outer_discarding_threshold": 0,
+        "outer_never_block": false,
+        "outer_policy": "blocking when full; controlled comparison only",
+        "outer_queued": 64,
+        "outer_remaining": 0,
+        "tcp_event_sent_callbacks": 1095,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:17.199357694Z"
+      },
+      {
+        "attempted": 2051,
+        "inner_accepted": 1960,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 64,
+        "outer_discarding_threshold": 0,
+        "outer_never_block": false,
+        "outer_policy": "blocking when full; controlled comparison only",
+        "outer_queued": 64,
+        "outer_remaining": 0,
+        "tcp_event_sent_callbacks": 1896,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:18.564950604Z"
+      },
+      {
+        "attempted": 2874,
+        "inner_accepted": 2759,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 64,
+        "outer_discarding_threshold": 0,
+        "outer_never_block": false,
+        "outer_policy": "blocking when full; controlled comparison only",
+        "outer_queued": 64,
+        "outer_remaining": 0,
+        "tcp_event_sent_callbacks": 2695,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:20.015207532Z"
+      },
+      {
+        "attempted": 3633,
+        "inner_accepted": 3559,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 64,
+        "outer_discarding_threshold": 0,
+        "outer_never_block": false,
+        "outer_policy": "blocking when full; controlled comparison only",
+        "outer_queued": 64,
+        "outer_remaining": 0,
+        "tcp_event_sent_callbacks": 3495,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:21.448956202Z"
+      },
+      {
+        "attempted": 4471,
+        "inner_accepted": 4359,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 64,
+        "outer_discarding_threshold": 0,
+        "outer_never_block": false,
+        "outer_policy": "blocking when full; controlled comparison only",
+        "outer_queued": 64,
+        "outer_remaining": 0,
+        "tcp_event_sent_callbacks": 4295,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:22.868136700Z"
+      }
+    ],
+    "request_samples": [
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-B-blocking-9e908276"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 1111.8020140056615,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 1019.366704,
+          "instance": "ss17-bai04-397545",
+          "logging_call_ms": 1014.661023,
+          "payload_bytes": 8192,
+          "run_id": "dist-B-blocking-9e908276",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:16.396582835Z"
+        },
+        "stderr": "",
+        "stdout": "{\"instance\":\"ss17-bai04-397545\",\"timestamp\":\"2026-12-26T21:42:16.396582835Z\",\"logging_call_ms\":1014.661023,\"payload_bytes\":8192,\"handler_ms\":1019.366704,\"attempted\":800,\"target_rate\":0,\"run_id\":\"dist-B-blocking-9e908276\"}",
+        "timed_out": false
+      },
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-B-blocking-36d38eaf"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 1041.816329001449,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 972.557061,
+          "instance": "ss17-bai04-397545",
+          "logging_call_ms": 970.592445,
+          "payload_bytes": 8192,
+          "run_id": "dist-B-blocking-36d38eaf",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:17.755372373Z"
+        },
+        "stderr": "",
+        "stdout": "{\"instance\":\"ss17-bai04-397545\",\"timestamp\":\"2026-12-26T21:42:17.755372373Z\",\"logging_call_ms\":970.592445,\"payload_bytes\":8192,\"handler_ms\":972.557061,\"attempted\":800,\"target_rate\":0,\"run_id\":\"dist-B-blocking-36d38eaf\"}",
+        "timed_out": false
+      },
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-B-blocking-eb61a44f"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 1119.1861299957964,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 1046.646976,
+          "instance": "ss17-bai04-397545",
+          "logging_call_ms": 1044.64197,
+          "payload_bytes": 8192,
+          "run_id": "dist-B-blocking-eb61a44f",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:19.198843683Z"
+        },
+        "stderr": "",
+        "stdout": "{\"instance\":\"ss17-bai04-397545\",\"timestamp\":\"2026-12-26T21:42:19.198843683Z\",\"logging_call_ms\":1044.64197,\"payload_bytes\":8192,\"handler_ms\":1046.646976,\"attempted\":800,\"target_rate\":0,\"run_id\":\"dist-B-blocking-eb61a44f\"}",
+        "timed_out": false
+      },
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-B-blocking-738b7b23"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 1104.9029860005248,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 1026.345107,
+          "instance": "ss17-bai04-397545",
+          "logging_call_ms": 1024.966087,
+          "payload_bytes": 8192,
+          "run_id": "dist-B-blocking-738b7b23",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:20.633734013Z"
+        },
+        "stderr": "",
+        "stdout": "{\"instance\":\"ss17-bai04-397545\",\"timestamp\":\"2026-12-26T21:42:20.633734013Z\",\"logging_call_ms\":1024.966087,\"payload_bytes\":8192,\"handler_ms\":1026.345107,\"attempted\":800,\"target_rate\":0,\"run_id\":\"dist-B-blocking-738b7b23\"}",
+        "timed_out": false
+      },
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-B-blocking-68fbf55e"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 1112.6560810007504,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 1042.266818,
+          "instance": "ss17-bai04-397545",
+          "logging_call_ms": 1040.743224,
+          "payload_bytes": 8192,
+          "run_id": "dist-B-blocking-68fbf55e",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:22.077569583Z"
+        },
+        "stderr": "",
+        "stdout": "{\"instance\":\"ss17-bai04-397545\",\"timestamp\":\"2026-12-26T21:42:22.077569583Z\",\"logging_call_ms\":1040.743224,\"payload_bytes\":8192,\"handler_ms\":1042.266818,\"attempted\":800,\"target_rate\":0,\"run_id\":\"dist-B-blocking-68fbf55e\"}",
+        "timed_out": false
+      },
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-B-blocking-d9b6d754"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 1104.33634200308,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 1036.106779,
+          "instance": "ss17-bai04-397545",
+          "logging_call_ms": 1034.807435,
+          "payload_bytes": 8192,
+          "run_id": "dist-B-blocking-d9b6d754",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:23.489660146Z"
+        },
+        "stderr": "",
+        "stdout": "{\"instance\":\"ss17-bai04-397545\",\"timestamp\":\"2026-12-26T21:42:23.489660146Z\",\"logging_call_ms\":1034.807435,\"payload_bytes\":8192,\"handler_ms\":1036.106779,\"attempted\":800,\"target_rate\":0,\"run_id\":\"dist-B-blocking-d9b6d754\"}",
+        "timed_out": false
+      }
+    ],
+    "shutdown": {
+      "bounded_wait_seconds": 18,
+      "final_listener_counters": {
+        "inner_accepted": 4800,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "tcp_event_sent_callbacks": 4800,
+        "tcp_send_failure_callbacks": 0
+      },
+      "forced_kill": false,
+      "logger_context_shutdown": "Spring graceful shutdown hook requested with SIGTERM; inspect console diagnostics and receiver accounting",
+      "name": "distribution-B-blocking",
+      "process_returncode": 143,
+      "shutdown_ms": 64.03847799811047
+    },
+    "workload": {
+      "drain_observation_deadline_seconds": 30,
+      "events_per_request": 800,
+      "payload_bytes": 8192,
+      "producer_concurrency": 1,
+      "receiver_pause_seconds": 1,
+      "request_count": 6
+    }
+  },
+  "C-wrapper": {
+    "configuration": "application/src/main/resources/logback-spring.xml",
+    "event_accounting": {
+      "attempted": 4800,
+      "confirmed_inner_append_rejections": 0,
+      "delivery_ratio": 1.0,
+      "drain_observation_deadline_seconds": 30,
+      "duplicates": 0,
+      "first_received_at": 1798321347.2733674,
+      "inner_exact_pending": "not exposed by public encoder 8.1 API",
+      "last_received_at": 1798321354.2260833,
+      "missing": 0,
+      "missing_event_ids": [],
+      "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+      "missing_ratio": 0.0,
+      "note": "Unaccounted includes possible outer drops and unobservable in-flight/shutdown state; not a confirmed permanent-loss counter.",
+      "outer_drop_counter": "not exposed by stock Logback AsyncAppender; no fabricated counter",
+      "outer_queued_at_pre_shutdown_snapshot": 0,
+      "received": 4800,
+      "received_bytes": 41503685,
+      "receiver_active_eps": 690.3777009131534,
+      "unaccounted_missing_beyond_confirmed_inner_rejections": 0,
+      "unexpected_ids": [],
+      "unique_received": 4800
+    },
+    "handler_distribution": {
+      "count": 6,
+      "max_ms": 20.7715,
+      "min_ms": 7.452233,
+      "p50_ms": 14.889788,
+      "p95_ms": 20.7715
+    },
+    "health_samples": [
+      {
+        "failed": 0,
+        "max_ms": 2.3961309998412617,
+        "p50_ms": 2.364247993682511,
+        "p95_ms": 2.3961309998412617,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 2.2781290026614442,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 2.3961309998412617,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 2.0860209988313727,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 2.364247993682511,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      },
+      {
+        "failed": 0,
+        "max_ms": 2.0877230053883977,
+        "p50_ms": 1.9888479946530424,
+        "p95_ms": 2.0877230053883977,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 1.9888479946530424,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 1.8253699963679537,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 1.6981320004560985,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 2.0877230053883977,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      },
+      {
+        "failed": 0,
+        "max_ms": 2.352611001697369,
+        "p50_ms": 2.102407001075335,
+        "p95_ms": 2.352611001697369,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 2.352611001697369,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 2.102407001075335,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 1.9657029988593422,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 1.7933740018634126,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      },
+      {
+        "failed": 0,
+        "max_ms": 2.2168120049173012,
+        "p50_ms": 2.0447580027393997,
+        "p95_ms": 2.2168120049173012,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 2.2168120049173012,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 2.0347909958218224,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 1.9901849955203943,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 2.0447580027393997,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      },
+      {
+        "failed": 0,
+        "max_ms": 2.6942570038954727,
+        "p50_ms": 2.196050998463761,
+        "p95_ms": 2.6942570038954727,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 2.6942570038954727,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 1.9634030031738803,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 2.196050998463761,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 1.86704499355983,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      },
+      {
+        "failed": 0,
+        "max_ms": 1.9741540018003434,
+        "p50_ms": 1.8644810043042526,
+        "p95_ms": 1.9741540018003434,
+        "samples": [
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 1.9741540018003434,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 1.8644810043042526,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 1.703073998214677,
+            "ok": true
+          },
+          {
+            "instance": "ss17-bai04-397940",
+            "latency_ms": 1.6819630036479793,
+            "ok": true
+          }
+        ],
+        "successful": 4
+      }
+    ],
+    "http_round_trip_distribution": {
+      "count": 6,
+      "max_ms": 99.96904900617665,
+      "min_ms": 78.26593900244916,
+      "p50_ms": 83.80727800249588,
+      "p95_ms": 99.96904900617665
+    },
+    "logging_call_distribution": {
+      "count": 6,
+      "max_ms": 17.894768,
+      "min_ms": 6.494682,
+      "p50_ms": 12.391462,
+      "p95_ms": 17.894768
+    },
+    "per_request_accounting": [
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321347.2733674,
+        "last_received_at": 1798321347.411009,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6917294,
+        "receiver_active_eps": 5812.19342780581,
+        "unexpected_ids": [],
+        "unique_received": 800
+      },
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321348.6470082,
+        "last_received_at": 1798321348.7828739,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6917288,
+        "receiver_active_eps": 5888.168012606561,
+        "unexpected_ids": [],
+        "unique_received": 800
+      },
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321349.9777696,
+        "last_received_at": 1798321350.1170437,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6917291,
+        "receiver_active_eps": 5744.067872048316,
+        "unexpected_ids": [],
+        "unique_received": 800
+      },
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321351.4251933,
+        "last_received_at": 1798321351.5019634,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6917254,
+        "receiver_active_eps": 10420.728143429908,
+        "unexpected_ids": [],
+        "unique_received": 800
+      },
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321352.763205,
+        "last_received_at": 1798321352.8609915,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6917278,
+        "receiver_active_eps": 8181.094537067288,
+        "unexpected_ids": [],
+        "unique_received": 800
+      },
+      {
+        "attempted": 800,
+        "delivery_ratio": 1.0,
+        "drain_observation_deadline_seconds": 30,
+        "duplicates": 0,
+        "first_received_at": 1798321354.0835116,
+        "last_received_at": 1798321354.2260833,
+        "missing": 0,
+        "missing_event_ids": [],
+        "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+        "missing_ratio": 0.0,
+        "received": 800,
+        "received_bytes": 6917280,
+        "receiver_active_eps": 5611.212246379114,
+        "unexpected_ids": [],
+        "unique_received": 800
+      }
+    ],
+    "queue_samples": [
+      {
+        "attempted": 800,
+        "inner_accepted": 800,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 8192,
+        "outer_discarding_threshold": 0,
+        "outer_never_block": true,
+        "outer_queued": 0,
+        "outer_remaining": 8192,
+        "tcp_event_sent_callbacks": 299,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:26.751396490Z"
+      },
+      {
+        "attempted": 1600,
+        "inner_accepted": 1600,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 8192,
+        "outer_discarding_threshold": 0,
+        "outer_never_block": true,
+        "outer_queued": 0,
+        "outer_remaining": 8192,
+        "tcp_event_sent_callbacks": 1097,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:28.119375768Z"
+      },
+      {
+        "attempted": 2400,
+        "inner_accepted": 2400,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 8192,
+        "outer_discarding_threshold": 0,
+        "outer_never_block": true,
+        "outer_queued": 0,
+        "outer_remaining": 8192,
+        "tcp_event_sent_callbacks": 1895,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:29.455026309Z"
+      },
+      {
+        "attempted": 3200,
+        "inner_accepted": 3200,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 8192,
+        "outer_discarding_threshold": 0,
+        "outer_never_block": true,
+        "outer_queued": 0,
+        "outer_remaining": 8192,
+        "tcp_event_sent_callbacks": 2695,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:30.903069239Z"
+      },
+      {
+        "attempted": 4000,
+        "inner_accepted": 4000,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 8192,
+        "outer_discarding_threshold": 0,
+        "outer_never_block": true,
+        "outer_queued": 0,
+        "outer_remaining": 8192,
+        "tcp_event_sent_callbacks": 3497,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:32.237804949Z"
+      },
+      {
+        "attempted": 4800,
+        "inner_accepted": 4800,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "outer_capacity": 8192,
+        "outer_discarding_threshold": 0,
+        "outer_never_block": true,
+        "outer_queued": 0,
+        "outer_remaining": 8192,
+        "tcp_event_sent_callbacks": 4297,
+        "tcp_send_failure_callbacks": 0,
+        "timestamp": "2026-12-26T21:42:33.553790205Z"
+      }
+    ],
+    "request_samples": [
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-C-wrapper-31599ec9"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 99.96904900617665,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 15.408872,
+          "instance": "ss17-bai04-397940",
+          "logging_call_ms": 12.391462,
+          "payload_bytes": 8192,
+          "run_id": "dist-C-wrapper-31599ec9",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:26.361609576Z"
+        },
+        "stderr": "",
+        "stdout": "{\"target_rate\":0,\"run_id\":\"dist-C-wrapper-31599ec9\",\"instance\":\"ss17-bai04-397940\",\"timestamp\":\"2026-12-26T21:42:26.361609576Z\",\"logging_call_ms\":12.391462,\"payload_bytes\":8192,\"handler_ms\":15.408872,\"attempted\":800}",
+        "timed_out": false
+      },
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-C-wrapper-e149f5cc"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 95.52447699388722,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 20.7715,
+          "instance": "ss17-bai04-397940",
+          "logging_call_ms": 17.894768,
+          "payload_bytes": 8192,
+          "run_id": "dist-C-wrapper-e149f5cc",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:27.731754410Z"
+        },
+        "stderr": "",
+        "stdout": "{\"target_rate\":0,\"run_id\":\"dist-C-wrapper-e149f5cc\",\"instance\":\"ss17-bai04-397940\",\"timestamp\":\"2026-12-26T21:42:27.731754410Z\",\"logging_call_ms\":17.894768,\"payload_bytes\":8192,\"handler_ms\":20.7715,\"attempted\":800}",
+        "timed_out": false
+      },
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-C-wrapper-eb2e0fa1"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 79.35396600078093,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 9.324791,
+          "instance": "ss17-bai04-397940",
+          "logging_call_ms": 7.615042,
+          "payload_bytes": 8192,
+          "run_id": "dist-C-wrapper-eb2e0fa1",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:29.051499086Z"
+        },
+        "stderr": "",
+        "stdout": "{\"target_rate\":0,\"run_id\":\"dist-C-wrapper-eb2e0fa1\",\"instance\":\"ss17-bai04-397940\",\"timestamp\":\"2026-12-26T21:42:29.051499086Z\",\"logging_call_ms\":7.615042,\"payload_bytes\":8192,\"handler_ms\":9.324791,\"attempted\":800}",
+        "timed_out": false
+      },
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-C-wrapper-3a3dae30"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 83.80727800249588,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 14.889788,
+          "instance": "ss17-bai04-397940",
+          "logging_call_ms": 13.513327,
+          "payload_bytes": 8192,
+          "run_id": "dist-C-wrapper-3a3dae30",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:30.503709703Z"
+        },
+        "stderr": "",
+        "stdout": "{\"target_rate\":0,\"run_id\":\"dist-C-wrapper-3a3dae30\",\"instance\":\"ss17-bai04-397940\",\"timestamp\":\"2026-12-26T21:42:30.503709703Z\",\"logging_call_ms\":13.513327,\"payload_bytes\":8192,\"handler_ms\":14.889788,\"attempted\":800}",
+        "timed_out": false
+      },
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-C-wrapper-1b43182d"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 81.31911099917488,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 7.452233,
+          "instance": "ss17-bai04-397940",
+          "logging_call_ms": 6.494682,
+          "payload_bytes": 8192,
+          "run_id": "dist-C-wrapper-1b43182d",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:31.836592712Z"
+        },
+        "stderr": "",
+        "stdout": "{\"target_rate\":0,\"run_id\":\"dist-C-wrapper-1b43182d\",\"instance\":\"ss17-bai04-397940\",\"timestamp\":\"2026-12-26T21:42:31.836592712Z\",\"logging_call_ms\":6.494682,\"payload_bytes\":8192,\"handler_ms\":7.452233,\"attempted\":800}",
+        "timed_out": false
+      },
+      {
+        "call": {
+          "count": 800,
+          "payload": 8192,
+          "run_id": "dist-C-wrapper-951ed231"
+        },
+        "exit_code": 0,
+        "http_round_trip_ms": 78.26593900244916,
+        "response": {
+          "attempted": 800,
+          "handler_ms": 10.555149,
+          "instance": "ss17-bai04-397940",
+          "logging_call_ms": 9.368464,
+          "payload_bytes": 8192,
+          "run_id": "dist-C-wrapper-951ed231",
+          "target_rate": 0,
+          "timestamp": "2026-12-26T21:42:33.149959670Z"
+        },
+        "stderr": "",
+        "stdout": "{\"target_rate\":0,\"run_id\":\"dist-C-wrapper-951ed231\",\"instance\":\"ss17-bai04-397940\",\"timestamp\":\"2026-12-26T21:42:33.149959670Z\",\"logging_call_ms\":9.368464,\"payload_bytes\":8192,\"handler_ms\":10.555149,\"attempted\":800}",
+        "timed_out": false
+      }
+    ],
+    "shutdown": {
+      "bounded_wait_seconds": 18,
+      "final_listener_counters": {
+        "inner_accepted": 4800,
+        "inner_append_failed": 0,
+        "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+        "tcp_event_sent_callbacks": 4800,
+        "tcp_send_failure_callbacks": 0
+      },
+      "forced_kill": false,
+      "logger_context_shutdown": "Spring graceful shutdown hook requested with SIGTERM; inspect console diagnostics and receiver accounting",
+      "name": "distribution-C-wrapper",
+      "process_returncode": 143,
+      "shutdown_ms": 64.3564710044302
+    },
+    "workload": {
+      "drain_observation_deadline_seconds": 30,
+      "events_per_request": 800,
+      "payload_bytes": 8192,
+      "producer_concurrency": 1,
+      "receiver_pause_seconds": 1,
+      "request_count": 6
+    }
+  }
+}

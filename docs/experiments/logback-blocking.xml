@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <!-- Artificial blocking comparison B, NOT the original default. -->
+    <springProperty scope="context" name="APP_NAME" source="app.logging.app-name" defaultValue="order-service"/>
+    <springProperty scope="context" name="LOGSTASH_DESTINATION" source="app.logging.logstash.destination" defaultValue="127.0.0.1:15004"/>
+    <appender name="LOGSTASH" class="net.logstash.logback.appender.LogstashTcpSocketAppender">
+        <destination>${LOGSTASH_DESTINATION}</destination>
+        <ringBufferSize>64</ringBufferSize>
+        <!-- Explicit finite retry; enough to stall AsyncAppender's worker during paused TCP. -->
+        <appendTimeout>3 seconds</appendTimeout>
+        <reconnectionDelay>1 second</reconnectionDelay>
+        <shutdownGracePeriod>5 seconds</shutdownGracePeriod>
+        <listener class="com.example.loggingdemo.DeliveryMetrics"/>
+        <encoder class="net.logstash.logback.encoder.LogstashEncoder">
+            <lineSeparator>UNIX</lineSeparator>
+            <includeContext>false</includeContext>
+            <customFields>{"app_name":"${APP_NAME}","env":"production"}</customFields>
+        </encoder>
+    </appender>
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <filter class="ch.qos.logback.classic.filter.ThresholdFilter"><level>WARN</level></filter>
+        <encoder class="net.logstash.logback.encoder.LogstashEncoder">
+            <customFields>{"app_name":"${APP_NAME}","env":"production"}</customFields>
+        </encoder>
+    </appender>
+    <appender name="BLOCKING_ASYNC" class="ch.qos.logback.classic.AsyncAppender">
+        <queueSize>64</queueSize>
+        <discardingThreshold>0</discardingThreshold>
+        <!-- Intentionally false only in this bounded educational comparison. -->
+        <neverBlock>false</neverBlock>
+        <maxFlushTime>3000</maxFlushTime>
+        <includeCallerData>false</includeCallerData>
+        <appender-ref ref="LOGSTASH"/>
+    </appender>
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+        <appender-ref ref="BLOCKING_ASYNC"/>
+    </root>
+</configuration>

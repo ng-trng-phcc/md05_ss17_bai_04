@@ -1,0 +1,25 @@
+{
+  "kernel_container_limits": "unavailable: user-manager delegated controllers=pids",
+  "docker_info_warnings": [
+    "WARNING: No memory limit support",
+    "WARNING: No swap limit support",
+    "WARNING: No cpu cfs quota support",
+    "WARNING: No cpu cfs period support",
+    "WARNING: No cpu shares support",
+    "WARNING: No cpuset support",
+    "WARNING: No io.weight support",
+    "WARNING: No io.weight (per device) support",
+    "WARNING: No io.max (rbps) support",
+    "WARNING: No io.max (wbps) support",
+    "WARNING: No io.max (riops) support",
+    "WARNING: No io.max (wiops) support"
+  ],
+  "selected_mode": "safe bounded application/JVM workload with active host MemAvailable and assignment-process-RSS watchdog",
+  "thresholds": {
+    "min_mem_available_mib": 3072,
+    "max_assignment_process_tree_rss_mib": 3072,
+    "max_runtime_seconds": 420
+  },
+  "explicitly_not_equivalent_to_kernel_cgroup_enforcement": true,
+  "resource_override": "resource overlay selected only after controller inspection; optional full quota overlay is not activated"
+}

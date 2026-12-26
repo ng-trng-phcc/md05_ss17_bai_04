@@ -1,0 +1,34 @@
+{
+  "status": "WITHIN_USERSpace_THRESHOLDS",
+  "failure_reason": null,
+  "minimum_mem_available_threshold_bytes": 3221225472,
+  "observed_minimum_mem_available_bytes": 4485730304,
+  "maximum_assignment_rss_threshold_bytes": 3221225472,
+  "observed_peak_assignment_rss_bytes": 962723840,
+  "max_runtime_seconds": 180,
+  "elapsed_seconds": 21.797,
+  "maximum_observed_assignment_cpu_cores": 2.5712185484335723,
+  "final_sample": {
+    "timestamp": 1798320405.6996922,
+    "elapsed_seconds": 21.797,
+    "host_mem_available_bytes": 4498116608,
+    "assignment_process_tree_rss_bytes": 962723840,
+    "assignment_process_tree_cpu_cores": 2.2392116289589223,
+    "assignment_containers_found": [
+      "rikkei-ss17-bai04-elasticsearch",
+      "rikkei-ss17-bai04-logstash"
+    ],
+    "assignment_containers_missing": [],
+    "expected_containers_active": true,
+    "observed_root_pids": [
+      360058,
+      360964
+    ],
+    "observed_process_count": 4,
+    "enforcement": "userspace observation only; no hard cgroup limit"
+  },
+  "sample_count": 22,
+  "maximum_cpu_cores_observed_before_tripwire": 6.0,
+  "enforcement": "NOT KERNEL ENFORCED. JVM caps and watchdog are bounded-workload safeguards only.",
+  "rootless_docker_cgroup_warnings": "CPU/memory/cpuset/io delegation absent; Docker reported no resource-limit support."
+}

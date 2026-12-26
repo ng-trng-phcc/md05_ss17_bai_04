@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <springProperty scope="context" name="APP_NAME" source="app.logging.app-name" defaultValue="order-service"/>
+    <springProperty scope="context" name="LOGSTASH_DESTINATION" source="app.logging.logstash.destination" defaultValue="127.0.0.1:15004"/>
+    <springProperty scope="context" name="RING_SIZE" source="app.logging.ring-size" defaultValue="8192"/>
+    <springProperty scope="context" name="OUTER_SIZE" source="app.logging.outer-size" defaultValue="8192"/>
+    <appender name="LOGSTASH" class="net.logstash.logback.appender.LogstashTcpSocketAppender">
+        <destination>${LOGSTASH_DESTINATION}</destination>
+        <ringBufferSize>${RING_SIZE}</ringBufferSize>
+        <appendTimeout>0 milliseconds</appendTimeout>
+        <reconnectionDelay>1 second</reconnectionDelay>
+        <shutdownGracePeriod>15 seconds</shutdownGracePeriod>
+        <listener class="com.example.loggingdemo.DeliveryMetrics"/>
+        <encoder class="net.logstash.logback.encoder.LogstashEncoder">
+            <lineSeparator>UNIX</lineSeparator>
+            <includeContext>false</includeContext>
+            <customFields>{"app_name":"${APP_NAME}","env":"production"}</customFields>
+        </encoder>
+    </appender>
+    <appender name="ASYNC_LOGSTASH" class="ch.qos.logback.classic.AsyncAppender">
+        <queueSize>${OUTER_SIZE}</queueSize>
+        <discardingThreshold>0</discardingThreshold>
+        <neverBlock>true</neverBlock>
+        <maxFlushTime>15000</maxFlushTime>
+        <includeCallerData>false</includeCallerData>
+        <appender-ref ref="LOGSTASH"/>
+    </appender>
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <!-- In every compared configuration: retain console, suppress bulk INFO output. -->
+        <filter class="ch.qos.logback.classic.filter.ThresholdFilter"><level>WARN</level></filter>
+        <encoder class="net.logstash.logback.encoder.LogstashEncoder">
+            <customFields>{"app_name":"${APP_NAME}","env":"production"}</customFields>
+        </encoder>
+    </appender>
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+        <appender-ref ref="ASYNC_LOGSTASH"/>
+    </root>
+</configuration>

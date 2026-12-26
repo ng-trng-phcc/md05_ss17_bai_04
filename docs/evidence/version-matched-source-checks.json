@@ -1,0 +1,251 @@
+[
+  {
+    "source": "https://raw.githubusercontent.com/logfellow/logstash-logback-encoder/logstash-logback-encoder-8.1/src/main/java/net/logstash/logback/appender/AsyncDisruptorAppender.java",
+    "status": 200,
+    "sha256": "9abf3cd8b74234ee182e952efd285b95d51812cb930d41210677242113846eeb",
+    "excerpts": [
+      {
+        "line": 109,
+        "text": "public static final int DEFAULT_RING_BUFFER_SIZE = 8192;"
+      },
+      {
+        "line": 121,
+        "text": "* Defaults to {@value #DEFAULT_RING_BUFFER_SIZE}."
+      },
+      {
+        "line": 125,
+        "text": "private int ringBufferSize = DEFAULT_RING_BUFFER_SIZE;"
+      },
+      {
+        "line": 248,
+        "text": "private Duration appendTimeout = Duration.buildByMilliseconds(0);"
+      },
+      {
+        "line": 690,
+        "text": "public int getRingBufferSize() {"
+      },
+      {
+        "line": 697,
+        "text": "* Defaults to {@value #DEFAULT_RING_BUFFER_SIZE}."
+      },
+      {
+        "line": 707,
+        "text": "throw new IllegalArgumentException(\"ringBufferSize must be a positive power of 2\");"
+      },
+      {
+        "line": 765,
+        "text": "this.appendTimeout = Objects.requireNonNull(appendTimeout);"
+      },
+      {
+        "line": 782,
+        "text": "public int getDroppedWarnFrequency() {"
+      }
+    ]
+  },
+  {
+    "source": "https://raw.githubusercontent.com/logfellow/logstash-logback-encoder/logstash-logback-encoder-8.1/src/main/java/net/logstash/logback/appender/AbstractLogstashTcpSocketAppender.java",
+    "status": 200,
+    "sha256": "9494c082ddf5bece7ff26fec14b8feb0b53d25c6135e2e9d8fbb2edf6f6e04d0",
+    "excerpts": [
+      {
+        "line": 125,
+        "text": "* @deprecated Use {@link #DEFAULT_RING_BUFFER_SIZE} instead"
+      },
+      {
+        "line": 128,
+        "text": "public static final int DEFAULT_QUEUE_SIZE = DEFAULT_RING_BUFFER_SIZE;"
+      },
+      {
+        "line": 1099,
+        "text": "if (!this.executorService.awaitTermination(1, TimeUnit.MINUTES)) {"
+      },
+      {
+        "line": 1344,
+        "text": "public int getWriteBufferSize() {"
+      },
+      {
+        "line": 1371,
+        "text": "public int getQueueSize() {"
+      }
+    ]
+  },
+  {
+    "source": "https://raw.githubusercontent.com/qos-ch/logback/v_1.5.34/logback-core/src/main/java/ch/qos/logback/core/AsyncAppenderBase.java",
+    "status": 200,
+    "sha256": "15f2e5505e8490a97cb881e7a9bb171a3f53f9303e893da543f94cbf03036362",
+    "excerpts": [
+      {
+        "line": 55,
+        "text": "int queueSize = DEFAULT_QUEUE_SIZE;"
+      },
+      {
+        "line": 60,
+        "text": "int discardingThreshold = UNDEFINED;"
+      },
+      {
+        "line": 61,
+        "text": "boolean neverBlock = false;"
+      },
+      {
+        "line": 71,
+        "text": "int maxFlushTime = DEFAULT_MAX_FLUSH_TIME;"
+      },
+      {
+        "line": 111,
+        "text": "if (discardingThreshold == UNDEFINED)"
+      },
+      {
+        "line": 112,
+        "text": "discardingThreshold = queueSize / 5;"
+      },
+      {
+        "line": 142,
+        "text": "worker.join(maxFlushTime);"
+      },
+      {
+        "line": 146,
+        "text": "addWarn(\"Max queue flush timeout (\" + maxFlushTime + \" ms) exceeded. Approximately \""
+      },
+      {
+        "line": 175,
+        "text": "blockingQueue.offer(eventObject);"
+      },
+      {
+        "line": 177,
+        "text": "putUninterruptibly(eventObject);"
+      },
+      {
+        "line": 181,
+        "text": "private void putUninterruptibly(E eventObject) {"
+      },
+      {
+        "line": 199,
+        "text": "public int getQueueSize() {"
+      },
+      {
+        "line": 204,
+        "text": "this.queueSize = queueSize;"
+      },
+      {
+        "line": 207,
+        "text": "public int getDiscardingThreshold() {"
+      },
+      {
+        "line": 212,
+        "text": "this.discardingThreshold = discardingThreshold;"
+      },
+      {
+        "line": 215,
+        "text": "public int getMaxFlushTime() {"
+      },
+      {
+        "line": 216,
+        "text": "return maxFlushTime;"
+      },
+      {
+        "line": 219,
+        "text": "public void setMaxFlushTime(int maxFlushTime) {"
+      },
+      {
+        "line": 220,
+        "text": "this.maxFlushTime = maxFlushTime;"
+      },
+      {
+        "line": 228,
+        "text": "public int getNumberOfElementsInQueue() {"
+      },
+      {
+        "line": 233,
+        "text": "this.neverBlock = neverBlock;"
+      },
+      {
+        "line": 249,
+        "text": "public int getRemainingCapacity() {"
+      }
+    ]
+  },
+  {
+    "source": "https://raw.githubusercontent.com/qos-ch/logback/v_1.5.34/logback-classic/src/main/java/ch/qos/logback/classic/AsyncAppender.java",
+    "status": 200,
+    "sha256": "b4c0cf35f38b478a2d389ea569b9094383fc3f3fe30195657e7554ab4710a704",
+    "excerpts": [
+      {
+        "line": 45,
+        "text": "eventObject.prepareForDeferredProcessing();"
+      },
+      {
+        "line": 47,
+        "text": "eventObject.getCallerData();"
+      }
+    ]
+  },
+  {
+    "source": "https://www.elastic.co/guide/en/logstash/7.17/persistent-queues.html",
+    "status": 200,
+    "sha256": "050416e327885f5c67d97e41b3d2df334c781cfb5844d882407fd64f2cd6ff8b",
+    "excerpts": [
+      {
+        "line": 197,
+        "text": "<code class=\"literal\">queue.type</code>"
+      },
+      {
+        "line": 201,
+        "text": "Specify <code class=\"literal\">persisted</code> to enable persistent queues. By default, persistent queues are disabled (default: <code class=\"literal\">queue.type: memory</code>)."
+      },
+      {
+        "line": 241,
+        "text": "<code class=\"literal\">queue.max_bytes</code>"
+      },
+      {
+        "line": 248,
+        "text": "queue will be sized at the value of <code class=\"literal\">queue.max_bytes</code> specified in"
+      },
+      {
+        "line": 255,
+        "text": "<p>Be sure that your disk has sufficient capacity to handle the cumulative total of <code class=\"literal\">queue.max_bytes</code> across all persistent queues."
+      },
+      {
+        "line": 256,
+        "text": "The total of <code class=\"literal\">queue.max_bytes</code> for <em>all</em> queues should be"
+      },
+      {
+        "line": 264,
+        "text": "require much buffering, you can set <code class=\"literal\">queue.max_bytes</code> to a smaller value."
+      },
+      {
+        "line": 317,
+        "text": "<p>You can control queue size with the <code class=\"literal\">queue.max_events</code> and  <code class=\"literal\">queue.max_bytes</code> settings."
+      },
+      {
+        "line": 460,
+        "text": "require much buffering, you can set <code class=\"literal\">queue.max_bytes</code> to a smaller value."
+      },
+      {
+        "line": 465,
+        "text": "<pre class=\"programlisting prettyprint lang-yaml\">queue.type: persisted"
+      },
+      {
+        "line": 466,
+        "text": "queue.max_bytes: 10mb</pre>"
+      },
+      {
+        "line": 756,
+        "text": "<p>Use <code class=\"literal\">queue.max_bytes</code> setting to configure the total capacity of the queue on"
+      },
+      {
+        "line": 760,
+        "text": "<pre class=\"programlisting prettyprint lang-yaml\">queue.type: persisted"
+      },
+      {
+        "line": 761,
+        "text": "queue.max_bytes: 8gb</pre>"
+      }
+    ]
+  },
+  {
+    "source": "https://www.elastic.co/guide/en/logstash/7.17/tuning-logstash.html",
+    "status": 200,
+    "sha256": "b2a337b1b44e62e90c4e45a83d383a3ac187919475564d923227b03fb8275fe1",
+    "excerpts": []
+  }
+]

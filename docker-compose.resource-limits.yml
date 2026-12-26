@@ -1,0 +1,13 @@
+# Optional kernel-enforced limits for a rootless Docker systemd user slice that
+# actually delegates cpu/memory/pids. The verification script MUST inspect
+# container cgroup files before workloads. Main Compose deliberately references
+# this file only after runtime capability and cgroup enforcement checks.
+services:
+  elasticsearch:
+    mem_limit: 1400m
+    cpus: 1.0
+    pids_limit: 256
+  logstash:
+    mem_limit: 1400m
+    cpus: 1.0
+    pids_limit: 256

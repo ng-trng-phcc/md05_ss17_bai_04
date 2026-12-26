@@ -1,0 +1,2 @@
+Using bundled JDK: /usr/share/logstash/jdk
+logstash 7.17.0

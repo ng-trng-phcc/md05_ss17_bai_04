@@ -1,0 +1,18 @@
+# Assignment-specific commands run/reproducible commands; no shell history or secrets.
+cd /home/white_ember/DevOps-Lab/md05_ss17_bai_04
+free -h
+df -h /home/white_ember /tmp/opencode
+docker -H unix:///run/user/$(id -u)/docker.sock ps --format 'table {{.Names}}\t{{.Image}}\t{{.Ports}}'
+docker -H unix:///run/user/$(id -u)/docker.sock stats --no-stream
+ss -ltnp
+/usr/sbin/sysctl vm.max_map_count
+java -version
+git -C /home/white_ember/DevOps-Lab/md05_ss17_bai_03 rev-parse HEAD
+mvn -B -f application/pom.xml clean verify
+docker compose config -q
+docker compose -p rikkei-ss17-bai04 up -d --wait
+bash scripts/verify-async-logging.sh --events 600 --payload 4096 --drain-seconds 5
+curl -fsS http://127.0.0.1:19604/_node/stats
+curl -fsS 'http://127.0.0.1:19204/_cat/indices?format=json'
+python3 scripts/verify-event-delivery.py .runtime/events.sqlite3 '{"within-capacity-async-RUN_ID":40}'
+sha256sum homework/session_17/exercise_04/*.png

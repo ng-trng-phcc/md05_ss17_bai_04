@@ -1,0 +1,18 @@
+Session 17 Exercise 04 — runtime verification
+Overall runtime acceptance: PASS
+Checks: 58/59
+
+A baseline: 1600/1600; handler 32.458 ms
+B blocking: 1599/1600; handler 4073.849 ms
+C wrapper: 1600/1600; handler 25.120 ms
+S saturation: 112/600; missing 488; duplicates 0
+Within capacity: 40/40; real Logstash -> Elasticsearch 40/40
+Six-request handler p50 (ms): native 13.750739; blocking 1036.106779; wrapper 14.889788
+Multi-request final: 6 bursts; health 11 successful; missing 0
+Bounded graceful JVM shutdowns: 7/7
+Rootless host cgroup: no kernel CPU/memory quota; guard min MemAvailable 3095 MiB; assignment peak RSS 1414 MiB; 150 samples
+
+Missing at deadline != automatically proven permanent loss.
+Full check details: docs/evidence/acceptance-checks.json
+Wrapper was not faster than native in the six-request samples; results are bounded workstation tests.
+No production-throughput or zero-log-loss guarantee; JVM/watchdog bounds are not kernel container quotas.

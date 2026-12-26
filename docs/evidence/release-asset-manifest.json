@@ -1,0 +1,172 @@
+[
+  {
+    "name": "01_original_tcp_appender_configuration.png",
+    "size_bytes": 242096,
+    "sha256": "30a948505f32152753753948ea345c02e8714a8f552458f506ac00b4f210c69d"
+  },
+  {
+    "name": "02_tcp_appender_internal_async_architecture.png",
+    "size_bytes": 265881,
+    "sha256": "cf58621c7048908da87fb11f1103e6d1a22f69b2f1b6f66030c1cdcee53b2290"
+  },
+  {
+    "name": "03_controlled_slow_receiver_running.png",
+    "size_bytes": 238905,
+    "sha256": "1a58ba8bd6445963858ef0c84f0627953125bc0f2b3ec60a181b7366be5b9ddd"
+  },
+  {
+    "name": "04_baseline_logging_performance.png",
+    "size_bytes": 297426,
+    "sha256": "dc808900b28ce0dfc81c3490550572da549db1f4a70e727be0e43a6ff1ebc931"
+  },
+  {
+    "name": "05_blocking_queue_backpressure_reproduced.png",
+    "size_bytes": 326377,
+    "sha256": "05e7c9f300624aee2da5fb23e8af8321638685d17364b1efdc7025d3225995b7"
+  },
+  {
+    "name": "06_async_appender_configuration.png",
+    "size_bytes": 348486,
+    "sha256": "2d631999199531e5e441573c1f7f700e24905843e2512dd2c28dbc6430a36e9c"
+  },
+  {
+    "name": "07_queue_and_discard_policy_configuration.png",
+    "size_bytes": 299621,
+    "sha256": "c4b0b3945cc0724041c3007e9e7dedc652176389ab80bf9fd817e2714b12114b"
+  },
+  {
+    "name": "08_application_responsive_under_congestion.png",
+    "size_bytes": 318273,
+    "sha256": "fd15639f5765f96c88b6ef0c38b05f2ba7ef2daf495563b53e1ffe2a72cda6b5"
+  },
+  {
+    "name": "09_actual_latency_comparison.png",
+    "size_bytes": 296843,
+    "sha256": "f9712fbf8dea9d7d042b4b3ba4a22a09ecd0cad11163aac6dabfc3514f973640"
+  },
+  {
+    "name": "10_queue_saturation_event_accounting.png",
+    "size_bytes": 320089,
+    "sha256": "eea11bb8a95ab9c6285d8a9b95541f4400d7f002a86ce22f22aef660506f0304"
+  },
+  {
+    "name": "11_within_capacity_log_delivery_verified.png",
+    "size_bytes": 251670,
+    "sha256": "1cec52ac1a118cb6a2968f809131a071749e708ba81cc0bd3217aeff546558d2"
+  },
+  {
+    "name": "12_logstash_elasticsearch_ingestion_verified.png",
+    "size_bytes": 297312,
+    "sha256": "02a6c24987e8a8d635bcb5d7312974e2cad91d61e6588b0bc0cffabcba1cf424"
+  },
+  {
+    "name": "13_graceful_queue_shutdown_verified.png",
+    "size_bytes": 296364,
+    "sha256": "0b5b05c8ef0a56469257ddb7038ada85fc0ae84b17d8b3d2e65b33c40191cb0b"
+  },
+  {
+    "name": "14_async_logging_verification_passed.png",
+    "size_bytes": 374894,
+    "sha256": "c8b4abbf7cb7a6c302d1d266b64fe0f4ac1a5f22bb6348444ba95b530a2bcd07"
+  },
+  {
+    "name": "application-health-results.json",
+    "size_bytes": 5683,
+    "sha256": "9921e28dcd2d58a58bb80aed3fcc1f8984af36a714b79e3329933027f301bcf2"
+  },
+  {
+    "name": "async-appender-architecture.md",
+    "size_bytes": 3678,
+    "sha256": "835f22d3872376c23f98672527591270b4b5ac56f466843cd5f3a70fd0fa056b"
+  },
+  {
+    "name": "async-appender-results.json",
+    "size_bytes": 4203,
+    "sha256": "99df30021df800abad7fd26de2ee9e00752bbb3f69b10fc5d6db799c20ce1620"
+  },
+  {
+    "name": "baseline-tcp-appender-results.json",
+    "size_bytes": 3656,
+    "sha256": "b35c02ef73c8b03f7741d91494a89fa7c5ec44dec6ed37e4fb77fcc211c60f81"
+  },
+  {
+    "name": "controlled-blocking-results.json",
+    "size_bytes": 5003,
+    "sha256": "81e39d21d07a790f288c671f770b616338fd5e7c57fff6e7bf6234fa2a3141e8"
+  },
+  {
+    "name": "dependency-versions.txt",
+    "size_bytes": 5452,
+    "sha256": "102b7a5bb23b867bc4d58bc1e5685ed10f0b1c4c89ab2cfe6b153a2cc70fd4b7"
+  },
+  {
+    "name": "docker-compose.yml",
+    "size_bytes": 1869,
+    "sha256": "a7e7aec307626016e8deb301d686dc035855af6e7f0a442a587814bb47f6dd54"
+  },
+  {
+    "name": "event-delivery-comparison.json",
+    "size_bytes": 24269,
+    "sha256": "3a1c043b0ab7da312de6306754a22349a7f7db806c44e7686f9cca5fc72bbfd6"
+  },
+  {
+    "name": "latency-comparison.json",
+    "size_bytes": 2540,
+    "sha256": "3d5d62864ff3ac5356bc2a606c6d8ccfb5bf223b677aca25933f5c368c551e3a"
+  },
+  {
+    "name": "linux_commands.txt",
+    "size_bytes": 932,
+    "sha256": "6e4575188a60d69286eb60430b856c7459553697c182225a979a321aa93dd49e"
+  },
+  {
+    "name": "logback-spring.xml",
+    "size_bytes": 2225,
+    "sha256": "70bc0349ce72d2ac53cd0f842fff13f1d197be8961ba1b7fd3b4f60e76c4bddd"
+  },
+  {
+    "name": "logging-backpressure-analysis.md",
+    "size_bytes": 3778,
+    "sha256": "3f3056fba41eb722cf3cd102efedc2f95b93fa84ef159db1cc4b48cc02976543"
+  },
+  {
+    "name": "logstash-indexed-events.json",
+    "size_bytes": 12872,
+    "sha256": "5340e04558128fad677bde9d3bfd12930511d1c4f9760a366d54f958f03e2511"
+  },
+  {
+    "name": "logstash.conf",
+    "size_bytes": 296,
+    "sha256": "27b8292ae4fac56c9f995b697749d40e81c9fd30339a282b917e8b7805e8dd04"
+  },
+  {
+    "name": "performance-and-delivery-report.md",
+    "size_bytes": 9999,
+    "sha256": "ba092707d1067d1596a63043e16a82bdbfda42e57c7b108b4eb4a97471c710c5"
+  },
+  {
+    "name": "queue-saturation-results.json",
+    "size_bytes": 34957,
+    "sha256": "b971b6d71feeeccd9df430543f425b1285f4345cc251f5032252dabac7cc4c51"
+  },
+  {
+    "name": "research-notes.md",
+    "size_bytes": 9913,
+    "sha256": "d3d8d168ff7aaccc77e01ed5d8ef4875f0c20d69804d2aae64241e707c14edcb"
+  },
+  {
+    "name": "shutdown-drain-results.json",
+    "size_bytes": 4135,
+    "sha256": "0632b065118c43834a59a7fbd4f374b52ff321329133b5ed880fc41b0b2a83eb"
+  },
+  {
+    "name": "verification-results.md",
+    "size_bytes": 2141,
+    "sha256": "ae67651f0466fa47676d56ba31e83787c36347eefb8335555341e57ed91f854e"
+  },
+  {
+    "name": "verification-summary.txt",
+    "size_bytes": 968,
+    "sha256": "60840c78372eeb6cd3d50d0b53a82003e1e19198460c9b69a38a679cee3d0b3d"
+  }
+]

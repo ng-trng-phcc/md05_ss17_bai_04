@@ -1,0 +1,100 @@
+[
+  {
+    "file": "01_original_tcp_appender_configuration.png",
+    "sha256": "30a948505f32152753753948ea345c02e8714a8f552458f506ac00b4f210c69d",
+    "size_bytes": 242096,
+    "source": "docs/legacy/logback-spring.xml",
+    "ocr_chars": 553
+  },
+  {
+    "file": "02_tcp_appender_internal_async_architecture.png",
+    "sha256": "cf58621c7048908da87fb11f1103e6d1a22f69b2f1b6f66030c1cdcee53b2290",
+    "size_bytes": 265881,
+    "source": "docs/research-notes.md; encoder 8.1 version-matched source",
+    "ocr_chars": 725
+  },
+  {
+    "file": "03_controlled_slow_receiver_running.png",
+    "sha256": "1a58ba8bd6445963858ef0c84f0627953125bc0f2b3ec60a181b7366be5b9ddd",
+    "size_bytes": 238905,
+    "source": ".runtime/receiver.stdout (actual loopback bind record)",
+    "ocr_chars": 543
+  },
+  {
+    "file": "04_baseline_logging_performance.png",
+    "sha256": "dc808900b28ce0dfc81c3490550572da549db1f4a70e727be0e43a6ff1ebc931",
+    "size_bytes": 297426,
+    "source": "docs/evidence/baseline-tcp-appender-results.json",
+    "ocr_chars": 706
+  },
+  {
+    "file": "05_blocking_queue_backpressure_reproduced.png",
+    "sha256": "05e7c9f300624aee2da5fb23e8af8321638685d17364b1efdc7025d3225995b7",
+    "size_bytes": 326377,
+    "source": "docs/evidence/controlled-blocking-results.json",
+    "ocr_chars": 889
+  },
+  {
+    "file": "06_async_appender_configuration.png",
+    "sha256": "2d631999199531e5e441573c1f7f700e24905843e2512dd2c28dbc6430a36e9c",
+    "size_bytes": 348486,
+    "source": "application/src/main/resources/logback-spring.xml",
+    "ocr_chars": 1146
+  },
+  {
+    "file": "07_queue_and_discard_policy_configuration.png",
+    "sha256": "c4b0b3945cc0724041c3007e9e7dedc652176389ab80bf9fd817e2714b12114b",
+    "size_bytes": 299621,
+    "source": "application/src/main/resources/logback-spring.xml + actual metrics",
+    "ocr_chars": 836
+  },
+  {
+    "file": "08_application_responsive_under_congestion.png",
+    "sha256": "fd15639f5765f96c88b6ef0c38b05f2ba7ef2daf495563b53e1ffe2a72cda6b5",
+    "size_bytes": 318273,
+    "source": "docs/evidence/application-health-results.json",
+    "ocr_chars": 816
+  },
+  {
+    "file": "09_actual_latency_comparison.png",
+    "sha256": "f9712fbf8dea9d7d042b4b3ba4a22a09ecd0cad11163aac6dabfc3514f973640",
+    "size_bytes": 296843,
+    "source": "docs/evidence/latency-comparison.json",
+    "ocr_chars": 642
+  },
+  {
+    "file": "10_queue_saturation_event_accounting.png",
+    "sha256": "eea11bb8a95ab9c6285d8a9b95541f4400d7f002a86ce22f22aef660506f0304",
+    "size_bytes": 320089,
+    "source": "docs/evidence/queue-saturation-results.json",
+    "ocr_chars": 919
+  },
+  {
+    "file": "11_within_capacity_log_delivery_verified.png",
+    "sha256": "1cec52ac1a118cb6a2968f809131a071749e708ba81cc0bd3217aeff546558d2",
+    "size_bytes": 251670,
+    "source": "docs/evidence/within-capacity-results.json",
+    "ocr_chars": 588
+  },
+  {
+    "file": "12_logstash_elasticsearch_ingestion_verified.png",
+    "sha256": "02a6c24987e8a8d635bcb5d7312974e2cad91d61e6588b0bc0cffabcba1cf424",
+    "size_bytes": 297312,
+    "source": "docs/evidence/logstash-indexed-events.json",
+    "ocr_chars": 781
+  },
+  {
+    "file": "13_graceful_queue_shutdown_verified.png",
+    "sha256": "0b5b05c8ef0a56469257ddb7038ada85fc0ae84b17d8b3d2e65b33c40191cb0b",
+    "size_bytes": 296364,
+    "source": "docs/evidence/shutdown-drain-results.json",
+    "ocr_chars": 828
+  },
+  {
+    "file": "14_async_logging_verification_passed.png",
+    "sha256": "c8b4abbf7cb7a6c302d1d266b64fe0f4ac1a5f22bb6348444ba95b530a2bcd07",
+    "size_bytes": 374894,
+    "source": "docs/evidence/verification-summary.txt",
+    "ocr_chars": 1333
+  }
+]

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <springProperty scope="context" name="APP_NAME" source="app.logging.app-name"/>
+    <springProperty scope="context" name="LOGSTASH_DESTINATION" source="app.logging.logstash.destination"/>
+    <appender name="LOGSTASH" class="net.logstash.logback.appender.LogstashTcpSocketAppender">
+        <destination>${LOGSTASH_DESTINATION}</destination>
+        <reconnectionDelay>1 second</reconnectionDelay>
+        <shutdownGracePeriod>20 seconds</shutdownGracePeriod>
+        <encoder class="net.logstash.logback.encoder.LogstashEncoder">
+            <lineSeparator>UNIX</lineSeparator>
+            <includeContext>false</includeContext>
+            <includeMdcKeyName>run_id</includeMdcKeyName>
+            <includeMdcKeyName>event_id</includeMdcKeyName>
+            <includeMdcKeyName>phase</includeMdcKeyName>
+            <customFields>{"app_name":"${APP_NAME}","env":"production"}</customFields>
+        </encoder>
+    </appender>
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder class="net.logstash.logback.encoder.LogstashEncoder">
+            <lineSeparator>UNIX</lineSeparator>
+            <includeContext>false</includeContext>
+            <includeMdcKeyName>run_id</includeMdcKeyName>
+            <includeMdcKeyName>event_id</includeMdcKeyName>
+            <includeMdcKeyName>phase</includeMdcKeyName>
+            <customFields>{"app_name":"${APP_NAME}","env":"production"}</customFields>
+        </encoder>
+    </appender>
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+        <appender-ref ref="LOGSTASH"/>
+    </root>
+</configuration>

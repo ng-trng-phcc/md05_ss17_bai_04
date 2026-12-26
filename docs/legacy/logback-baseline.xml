@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <springProperty scope="context" name="APP_NAME" source="app.logging.app-name" defaultValue="order-service"/>
+    <springProperty scope="context" name="LOGSTASH_DESTINATION" source="app.logging.logstash.destination" defaultValue="127.0.0.1:15004"/>
+    <appender name="LOGSTASH" class="net.logstash.logback.appender.LogstashTcpSocketAppender">
+        <destination>${LOGSTASH_DESTINATION}</destination>
+        <!-- Native defaults unchanged: ringBufferSize=8192, appendTimeout=0 ms. -->
+        <reconnectionDelay>1 second</reconnectionDelay>
+        <shutdownGracePeriod>5 seconds</shutdownGracePeriod>
+        <listener class="com.example.loggingdemo.DeliveryMetrics"/>
+        <encoder class="net.logstash.logback.encoder.LogstashEncoder">
+            <lineSeparator>UNIX</lineSeparator>
+            <includeContext>false</includeContext>
+            <customFields>{"app_name":"${APP_NAME}","env":"production"}</customFields>
+        </encoder>
+    </appender>
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <filter class="ch.qos.logback.classic.filter.ThresholdFilter"><level>WARN</level></filter>
+        <encoder class="net.logstash.logback.encoder.LogstashEncoder">
+            <customFields>{"app_name":"${APP_NAME}","env":"production"}</customFields>
+        </encoder>
+    </appender>
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+        <appender-ref ref="LOGSTASH"/>
+    </root>
+</configuration>

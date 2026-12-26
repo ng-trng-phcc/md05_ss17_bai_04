@@ -1,0 +1,142 @@
+{
+  "appender_diagnostics": [
+    "04:40:12,727 |-WARN in net.logstash.logback.appender.LogstashTcpSocketAppender[LOGSTASH] - Dropped 1 events (and counting...) due to ring buffer at max capacity [64]",
+    "04:40:13,626 |-WARN in net.logstash.logback.appender.LogstashTcpSocketAppender[LOGSTASH] - Dropped 1 total events due to ring buffer at max capacity [64]"
+  ],
+  "appender_metrics": {
+    "attempted": 1600,
+    "inner_accepted": 1535,
+    "inner_append_failed": 1,
+    "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+    "outer_capacity": 64,
+    "outer_discarding_threshold": 0,
+    "outer_never_block": false,
+    "outer_policy": "blocking when full; controlled comparison only",
+    "outer_queued": 61,
+    "outer_remaining": 3,
+    "tcp_event_sent_callbacks": 1489,
+    "tcp_send_failure_callbacks": 0,
+    "timestamp": "2026-12-26T21:40:13.764524560Z"
+  },
+  "configuration": "docs/experiments/logback-blocking.xml",
+  "event_accounting": {
+    "attempted": 1600,
+    "confirmed_inner_append_rejections": 1,
+    "delivery_ratio": 0.999375,
+    "drain_observation_deadline_seconds": 30,
+    "duplicates": 0,
+    "first_received_at": 1798321213.5792544,
+    "inner_exact_pending": "not exposed by public encoder 8.1 API",
+    "last_received_at": 1798321213.79646,
+    "missing": 1,
+    "missing_event_ids": [
+      "controlled-blocking-1b08cb12-356"
+    ],
+    "missing_interpretation": "Not received by bounded drain deadline; not automatically proven permanent loss",
+    "missing_ratio": 0.000625,
+    "note": "Unaccounted includes possible outer drops and unobservable in-flight/shutdown state; not a confirmed permanent-loss counter.",
+    "outer_drop_counter": "not exposed by stock Logback AsyncAppender; no fabricated counter",
+    "outer_queued_at_pre_shutdown_snapshot": 61,
+    "received": 1599,
+    "received_bytes": 13851357,
+    "receiver_active_eps": 7361.691209691052,
+    "unaccounted_missing_beyond_confirmed_inner_rejections": 0,
+    "unexpected_ids": [],
+    "unique_received": 1599
+  },
+  "inner_ring_capacity": 64,
+  "metrics_during_congestion": {
+    "attempted": 469,
+    "inner_accepted": 356,
+    "inner_append_failed": 0,
+    "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+    "outer_capacity": 64,
+    "outer_discarding_threshold": 0,
+    "outer_never_block": false,
+    "outer_policy": "blocking when full; controlled comparison only",
+    "outer_queued": 64,
+    "outer_remaining": 0,
+    "tcp_event_sent_callbacks": 292,
+    "tcp_send_failure_callbacks": 0,
+    "timestamp": "2026-12-26T21:40:11.820839135Z"
+  },
+  "outer_capacity": 64,
+  "receiver": {
+    "bytes": 27688046,
+    "connections": 2,
+    "delay_ms": 50.0,
+    "invalid": 0,
+    "lines": 3231,
+    "mode": "normal",
+    "pause_until": 0,
+    "slow_until": 0,
+    "started_at": 1798321194.5612833,
+    "transitions": [
+      {
+        "at": 1798321197.4757602,
+        "mode": "paused",
+        "seconds": 4.0
+      },
+      {
+        "at": 1798321201.4758983,
+        "mode": "normal",
+        "seconds": 0.0
+      },
+      {
+        "at": 1798321209.569548,
+        "mode": "paused",
+        "seconds": 4.0
+      },
+      {
+        "at": 1798321213.5697367,
+        "mode": "normal",
+        "seconds": 0.0
+      }
+    ]
+  },
+  "request": {
+    "call": {
+      "count": 1600,
+      "payload": 8192,
+      "run_id": "controlled-blocking-1b08cb12"
+    },
+    "exit_code": 0,
+    "http_round_trip_ms": 4168.673464999301,
+    "response": {
+      "attempted": 1600,
+      "handler_ms": 4073.849036,
+      "instance": "ss17-bai04-392572",
+      "logging_call_ms": 4069.168849,
+      "payload_bytes": 8192,
+      "run_id": "controlled-blocking-1b08cb12",
+      "target_rate": 0,
+      "timestamp": "2026-12-26T21:40:13.752912139Z"
+    },
+    "stderr": "",
+    "stdout": "{\"target_rate\":0,\"run_id\":\"controlled-blocking-1b08cb12\",\"instance\":\"ss17-bai04-392572\",\"timestamp\":\"2026-12-26T21:40:13.752912139Z\",\"logging_call_ms\":4069.168849,\"payload_bytes\":8192,\"handler_ms\":4073.849036,\"attempted\":1600}",
+    "timed_out": false
+  },
+  "shutdown": {
+    "bounded_wait_seconds": 18,
+    "final_listener_counters": {
+      "inner_accepted": 1599,
+      "inner_append_failed": 1,
+      "inner_occupancy": "not exposed by public encoder 8.1 API; accepted-sent is not exact occupancy",
+      "tcp_event_sent_callbacks": 1599,
+      "tcp_send_failure_callbacks": 0
+    },
+    "forced_kill": false,
+    "logger_context_shutdown": "Spring graceful shutdown hook requested with SIGTERM; inspect console diagnostics and receiver accounting",
+    "name": "controlled-blocking",
+    "process_returncode": 143,
+    "shutdown_ms": 63.72798400116153
+  },
+  "workload": {
+    "attempted": 1600,
+    "drain_deadline_seconds": 5.0,
+    "payload_bytes": 8192,
+    "producer_concurrency": 1,
+    "receiver_mode": "read paused for 4 seconds, then resumed",
+    "run_id": "controlled-blocking-1b08cb12"
+  }
+}

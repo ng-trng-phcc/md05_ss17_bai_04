@@ -1,0 +1,62 @@
+Actual resource inspection: 2026-12-26T20:46:50.795483+00:00
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       8.7Gi       635Mi       2.2Gi       8.4Gi       6.5Gi
+Swap:           15Gi       3.3Gi        12Gi
+
+
+exit=0
+$ df -h /home/white_ember /tmp/opencode
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p3  460G  138G  321G  30% /home
+tmpfs           7.7G  1.7G  6.0G  23% /tmp
+
+
+exit=0
+$ docker ps --format table {{.Names}}	{{.Image}}	{{.Ports}}
+NAMES                             IMAGE                                                  PORTS
+rikkei-ss17-bai04-logstash        docker.elastic.co/logstash/logstash:7.17.0             5044/tcp, 127.0.0.1:15004->5000/tcp, 127.0.0.1:19604->9600/tcp
+rikkei-ss17-bai04-elasticsearch   docker.elastic.co/elasticsearch/elasticsearch:7.17.0   9300/tcp, 127.0.0.1:19204->9200/tcp
+mam-flash-mssql                   mcr.microsoft.com/mssql/server:2022-latest             127.0.0.1:18103->1433/tcp
+
+
+exit=0
+$ docker stats --no-stream --format table {{.Name}}	{{.CPUPerc}}	{{.MemUsage}}
+NAME                              CPU %     MEM USAGE / LIMIT
+rikkei-ss17-bai04-logstash        0.14%     0B / 0B
+rikkei-ss17-bai04-elasticsearch   0.15%     0B / 0B
+mam-flash-mssql                   0.57%     0B / 0B
+
+
+exit=0
+$ ss -ltnp
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      200        127.0.0.1:5432       0.0.0.0:*    users:(("postgres",pid=1400,fd=7))
+LISTEN 0      4096       127.0.0.1:15004      0.0.0.0:*    users:(("rootlesskit",pid=6394,fd=9))
+LISTEN 0      2048         0.0.0.0:8080       0.0.0.0:*    users:(("gunicorn",pid=1450,fd=5),("gunicorn",pid=1441,fd=5),("gunicorn",pid=1401,fd=5))
+LISTEN 0      4096       127.0.0.1:8082       0.0.0.0:*    users:(("php",pid=1397,fd=4))
+LISTEN 0      512        127.0.0.1:49374      0.0.0.0:*    users:(("opencode.exe",pid=4857,fd=10))
+LISTEN 0      4096       127.0.0.1:18103      0.0.0.0:*    users:(("rootlesskit",pid=6394,fd=11))
+LISTEN 0      4096       127.0.0.1:19204      0.0.0.0:*    users:(("rootlesskit",pid=6394,fd=22))
+LISTEN 0      4096       127.0.0.1:19604      0.0.0.0:*    users:(("rootlesskit",pid=6394,fd=14))
+LISTEN 0      100        127.0.0.1:3306       0.0.0.0:*    users:(("mysqld",pid=1390,fd=16))
+LISTEN 0      4096               *:4533             *:*    users:(("navidrome",pid=1392,fd=19))
+
+
+exit=0
+$ /usr/sbin/sysctl vm.max_map_count
+vm.max_map_count = 1048576
+
+
+exit=0
+$ docker info --format {{json .Warnings}}
+["WARNING: No memory limit support","WARNING: No swap limit support","WARNING: No cpu cfs quota support","WARNING: No cpu cfs period support","WARNING: No cpu shares support","WARNING: No cpuset support","WARNING: No io.weight support","WARNING: No io.weight (per device) support","WARNING: No io.max (rbps) support","WARNING: No io.max (wbps) support","WARNING: No io.max (riops) support","WARNING: No io.max (wiops) support"]
+
+
+exit=0
+$ docker inspect rikkei-ss17-bai04-elasticsearch rikkei-ss17-bai04-logstash --format {{.Name}} {{json .Config.Env}}
+/rikkei-ss17-bai04-elasticsearch ["ES_JAVA_OPTS=-Xms384m -Xmx384m -XX:ActiveProcessorCount=2 -XX:MaxDirectMemorySize=128m","JDK_JAVA_OPTIONS=-XX:-UseContainerSupport","discovery.type=single-node","node.store.allow_mmap=false","xpack.security.enabled=false","PATH=/usr/share/elasticsearch/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin","ELASTIC_CONTAINER=true"]
+/rikkei-ss17-bai04-logstash ["LS_JAVA_OPTS=-Xms384m -Xmx384m -XX:ActiveProcessorCount=2 -XX:MaxDirectMemorySize=128m","PIPELINE_BATCH_SIZE=20","PIPELINE_ECS_COMPATIBILITY=disabled","PIPELINE_WORKERS=1","XPACK_MONITORING_ENABLED=false","PATH=/usr/share/logstash/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin","ELASTIC_CONTAINER=true","LANG=en_US.UTF-8","LC_ALL=en_US.UTF-8"]
+
+
+exit=0
